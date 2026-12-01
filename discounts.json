@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T10:00:00+09:00",
+  "updatedAt": "2026-12-01T10:21:35+09:00",
   "stores": {
     "musinsa": {
       "name": "무신사",
@@ -41,16 +41,15 @@
     },
     "naver": {
       "name": "네이버 공식스토어",
-      "ok": false,
-      "checkedAt": "2026-12-01T06:40:36+09:00",
-      "lastSuccessAt": "2026-11-17T10:01:26+09:00",
-      "scanned": 25,
-      "discounted": 25,
-      "error": "네이버 Work 스냅샷이 332시간 전 자료임",
+      "ok": true,
+      "checkedAt": "2026-12-01T10:21:35+09:00",
+      "lastSuccessAt": "2026-12-01T10:21:35+09:00",
+      "scanned": 347,
+      "discounted": 26,
+      "error": "",
       "source": "work-browser",
-      "snapshotAt": "2026-11-17T10:01:26+09:00",
-      "offerType": "fixed",
-      "pointsNote": "네이버플러스 10% 적립 · 한도와 전 상품 적용 범위 미확인"
+      "snapshotAt": "2026-12-01T10:21:35+09:00",
+      "offerType": "fixed"
     }
   },
   "items": [
@@ -4825,23 +4824,6 @@
       "firstSeen": "2026-11-05T13:46:21+09:00"
     },
     {
-      "store": "naver",
-      "id": "13798472460",
-      "name": "인절미 찰떡파이 5EA 세트",
-      "url": "https://brand.naver.com/starbucks/products/13798472460",
-      "image": "https://shop-phinf.pstatic.net/20261008_264/17914333904748alEn_PNG/64365521704255501_1961892955.png?type=o1000",
-      "price": 75520,
-      "originalPrice": 79500,
-      "rate": 5,
-      "soldOut": false,
-      "offerType": "fixed+coupon",
-      "offerNote": "기본 할인가 75,520원 · 알림받기 11% 쿠폰 적용 최대 67,210원",
-      "conditionalPrice": 67210,
-      "verifiedAt": "2026-11-17T16:41:30+09:00",
-      "verificationStatus": "verified",
-      "firstSeen": "2026-11-05T13:46:21+09:00"
-    },
-    {
       "store": "musinsa",
       "id": "6347243",
       "name": "SS 시그니처 포포 텀블러 296ml",
@@ -4860,6 +4842,38 @@
       "verificationStatus": "verified",
       "manualExpiresAt": "2026-11-25T04:09:50+09:00",
       "manualPinned": true
+    },
+    {
+      "store": "naver",
+      "id": "13485964963",
+      "name": "[4+1] 시그니처 그린 사이렌 머그 473ml",
+      "url": "https://brand.naver.com/starbucks/products/13485964963",
+      "image": "",
+      "price": 88000,
+      "originalPrice": 110000,
+      "rate": 20,
+      "soldOut": false,
+      "shipping": "무료배송(30,000원 이상) · 제주/도서지역 추가 3,000원",
+      "verifiedAt": "2026-12-01T10:21:35+09:00",
+      "verificationStatus": "verified",
+      "offerNote": "공식 상세에서 구매하기 활성 · 최대 적립 13,700원은 멤버십·결제수단 등 조건부",
+      "firstSeen": "2026-12-01T10:21:35+09:00"
+    },
+    {
+      "store": "naver",
+      "id": "11677125224",
+      "name": "SS 웬디 텀블러 621ml, 시그니처",
+      "url": "https://brand.naver.com/starbucks/products/11677125224",
+      "image": "",
+      "price": 38700,
+      "originalPrice": 43000,
+      "rate": 10,
+      "soldOut": false,
+      "shipping": "무료배송(30,000원 이상) · 제주/도서지역 추가 3,000원",
+      "verifiedAt": "2026-12-01T10:21:35+09:00",
+      "verificationStatus": "verified",
+      "offerNote": "공식 상세에서 구매하기 활성 · 최대 적립 6,305원은 멤버십·결제수단 등 조건부",
+      "firstSeen": "2026-12-01T10:21:35+09:00"
     }
   ]
 }
