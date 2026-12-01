@@ -434,7 +434,7 @@
    "price": 22116,
    "originalPrice": 30000,
    "rate": 26,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
@@ -2342,7 +2342,7 @@
    "price": 36860,
    "originalPrice": 40000,
    "rate": 7,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
@@ -3722,7 +3722,7 @@
    "price": 52525,
    "originalPrice": 57000,
    "rate": 7,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
@@ -3734,7 +3734,7 @@
    "price": 49761,
    "originalPrice": 54000,
    "rate": 7,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
