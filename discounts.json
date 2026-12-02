@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T21:13:19+09:00",
+ "updatedAt": "2026-12-02T10:13:00+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
-   "ok": false,
-   "checkedAt": "2026-12-01T21:13:19+09:00",
-   "lastSuccessAt": "2026-11-24T10:09:50+09:00",
-   "scanned": 276,
-   "discounted": 118,
-   "error": "https://api.musinsa.com/api2/dp/v2/plp/goods?gf=A&sortCode=DISCOUNT_RATE&brand=s -> HTTP Error 403: Forbidden",
-   "source": "official-text-api+product-page"
+   "ok": true,
+   "checkedAt": "2026-12-02T10:13:00+09:00",
+   "lastSuccessAt": "2026-12-02T10:13:00+09:00",
+   "scanned": 269,
+   "discounted": 84,
+   "error": "",
+   "source": "work-browser"
   },
   "29cm": {
    "name": "29CM",
@@ -42,10 +42,10 @@
   "naver": {
    "name": "네이버 공식스토어",
    "ok": true,
-   "checkedAt": "2026-12-01T21:13:19+09:00",
-   "lastSuccessAt": "2026-12-01T10:21:35+09:00",
-   "scanned": 347,
-   "discounted": 26,
+   "checkedAt": "2026-12-02T10:13:00+09:00",
+   "lastSuccessAt": "2026-12-02T10:13:00+09:00",
+   "scanned": 357,
+   "discounted": 40,
    "error": "",
    "source": "work-browser",
    "snapshotAt": "2026-12-01T10:21:35+09:00",
@@ -62,8 +62,9 @@
    "price": 18000,
    "originalPrice": 36000,
    "rate": 50,
-   "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "soldOut": true,
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "naver",
@@ -83,11 +84,12 @@
    "name": "페스티벌 실리콘 런치 박스",
    "url": "https://www.musinsa.com/products/5655905",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655905/5655905_17616463588875_500.jpg",
-   "price": 20130,
+   "price": 23430,
    "originalPrice": 33000,
-   "rate": 39,
+   "rate": 29,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -99,7 +101,9 @@
    "originalPrice": 19000,
    "rate": 37,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -111,7 +115,9 @@
    "originalPrice": 18000,
    "rate": 37,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -119,11 +125,12 @@
    "name": "펭귄북스 포스트카드북",
    "url": "https://www.musinsa.com/products/5655899",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655899/5655899_17616462905567_500.jpg",
-   "price": 11430,
+   "price": 9630,
    "originalPrice": 18000,
-   "rate": 37,
+   "rate": 47,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -135,7 +142,9 @@
    "originalPrice": 39000,
    "rate": 37,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -143,11 +152,12 @@
    "name": "SS 레몬 벨류 텀블러 473ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5655928",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655928/5655928_17616465733807_500.jpg",
-   "price": 37490,
+   "price": 31590,
    "originalPrice": 59000,
-   "rate": 36,
+   "rate": 46,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -155,11 +165,12 @@
    "name": "SS 플레이모빌 킨토 플레이 콜드컵 300ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5600761",
    "image": "https://image.msscdn.net/images/goods_img/20251016/5600761/5600761_17606035809748_500.jpg",
-   "price": 34950,
+   "price": 29450,
    "originalPrice": 55000,
-   "rate": 36,
+   "rate": 46,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -167,11 +178,12 @@
    "name": "펭귄북스 노트 세트 (2P)",
    "url": "https://www.musinsa.com/products/5655897",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655897/5655897_17616462856684_500.jpg",
-   "price": 13980,
+   "price": 11780,
    "originalPrice": 22000,
-   "rate": 36,
+   "rate": 46,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -179,11 +191,12 @@
    "name": "펭귄북스 키체인",
    "url": "https://www.musinsa.com/products/5655903",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655903/5655903_17616463380759_500.jpg",
-   "price": 14610,
+   "price": 12310,
    "originalPrice": 23000,
-   "rate": 36,
+   "rate": 46,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -191,11 +204,12 @@
    "name": "펭귄북스 틴 케이스(스티키노트)",
    "url": "https://www.musinsa.com/products/5655898",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655898/5655898_17616462881492_500.jpg",
-   "price": 13980,
+   "price": 11780,
    "originalPrice": 22000,
-   "rate": 36,
+   "rate": 46,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -207,7 +221,9 @@
    "originalPrice": 46000,
    "rate": 35,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -215,11 +231,12 @@
    "name": "젤리덕 머그 세트 355ml (2P)",
    "url": "https://www.musinsa.com/products/5952922",
    "image": "https://image.msscdn.net/images/goods_img/20260129/5952922/5952922_17696507209767_500.jpg",
-   "price": 29900,
+   "price": 34500,
    "originalPrice": 46000,
-   "rate": 35,
+   "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "wconcept",
@@ -335,11 +352,12 @@
    "name": "레어로우 스타벅스 에디션 마그넷 세트",
    "url": "https://www.musinsa.com/products/5655902",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655902/5655902_17616463217244_500.jpg",
-   "price": 13300,
+   "price": 11300,
    "originalPrice": 19000,
-   "rate": 30,
+   "rate": 41,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -347,11 +365,12 @@
    "name": "굿포유 베어리스타 키체인",
    "url": "https://www.musinsa.com/products/5655908",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655908/5655908_17616463790482_500.jpg",
-   "price": 14400,
+   "price": 12240,
    "originalPrice": 20000,
-   "rate": 28,
+   "rate": 39,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -359,11 +378,12 @@
    "name": "클로버 위시 베어리스타 키체인",
    "url": "https://www.musinsa.com/products/5562767",
    "image": "https://image.msscdn.net/images/goods_img/20251001/5562767/5562767_17826995280043_500.jpg",
-   "price": 18720,
+   "price": 15910,
    "originalPrice": 26000,
-   "rate": 28,
+   "rate": 39,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -371,11 +391,12 @@
    "name": "SS 스위티 크림 하비 콜드컵 355ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5655933",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655933/5655933_17616466094168_500.jpg",
-   "price": 25550,
+   "price": 21710,
    "originalPrice": 35000,
-   "rate": 27,
+   "rate": 38,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -383,11 +404,12 @@
    "name": "SS 코리아 단청 트로이 텀블러 473ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5655930",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655930/5655930_17616465902185_500.jpg",
-   "price": 32850,
+   "price": 27920,
    "originalPrice": 45000,
-   "rate": 27,
+   "rate": 38,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -399,7 +421,9 @@
    "originalPrice": 25000,
    "rate": 27,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -407,11 +431,12 @@
    "name": "페스티벌 포터블 핸드타올",
    "url": "https://www.musinsa.com/products/5655912",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655912/5655912_17616464074649_500.jpg",
-   "price": 14600,
+   "price": 12410,
    "originalPrice": 20000,
-   "rate": 27,
+   "rate": 38,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "wconcept",
@@ -563,11 +588,12 @@
    "name": "베이비포니 베어리스타 키체인",
    "url": "https://www.musinsa.com/products/5847472",
    "image": "https://image.msscdn.net/images/goods_img/20251223/5847472/5847472_17664503451596_500.jpg",
-   "price": 18750,
+   "price": 15930,
    "originalPrice": 25000,
-   "rate": 25,
+   "rate": 36,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -575,11 +601,12 @@
    "name": "스포티 워터보틀 파우치",
    "url": "https://www.musinsa.com/products/5562729",
    "image": "https://image.msscdn.net/images/goods_img/20251001/5562729/5562729_17642946460289_500.jpg",
-   "price": 9750,
+   "price": 8280,
    "originalPrice": 13000,
-   "rate": 25,
+   "rate": 36,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -591,7 +618,9 @@
    "originalPrice": 25000,
    "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -599,11 +628,12 @@
    "name": "하트풀 미니 파우치백",
    "url": "https://www.musinsa.com/products/5953170",
    "image": "https://image.msscdn.net/images/goods_img/20260129/5953170/5953170_17696519240990_500.jpg",
-   "price": 21750,
+   "price": 18480,
    "originalPrice": 29000,
-   "rate": 25,
+   "rate": 36,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "naver",
@@ -659,11 +689,12 @@
    "name": "니트 플레이트",
    "url": "https://www.musinsa.com/products/5716451",
    "image": "https://image.msscdn.net/images/goods_img/20251111/5716451/5716451_17628489978234_500.jpg",
-   "price": 16940,
+   "price": 14390,
    "originalPrice": 22000,
-   "rate": 23,
+   "rate": 35,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -671,13 +702,13 @@
    "name": "SS 포니앤플라워 콜드컵 591ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5847480",
    "image": "",
-   "price": 34320,
+   "price": 38720,
    "originalPrice": 44000,
-   "rate": 22,
+   "rate": 12,
    "soldOut": false,
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
-   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
    "verificationStatus": "text-only"
   },
   {
@@ -686,13 +717,13 @@
    "name": "SS 하이드로 플라스크 핑크 텀블러 591ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5943520",
    "image": "",
-   "price": 40560,
+   "price": 45760,
    "originalPrice": 52000,
-   "rate": 22,
+   "rate": 12,
    "soldOut": false,
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
-   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
    "verificationStatus": "text-only"
   },
   {
@@ -705,7 +736,9 @@
    "originalPrice": 42000,
    "rate": 22,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "kakao",
@@ -729,7 +762,9 @@
    "originalPrice": 135000,
    "rate": 20,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -741,7 +776,9 @@
    "originalPrice": 135000,
    "rate": 20,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -753,7 +790,9 @@
    "originalPrice": 135000,
    "rate": 20,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -765,7 +804,9 @@
    "originalPrice": 55000,
    "rate": 20,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -777,7 +818,9 @@
    "originalPrice": 65000,
    "rate": 20,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -789,7 +832,9 @@
    "originalPrice": 95000,
    "rate": 20,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -888,7 +933,9 @@
    "originalPrice": 26000,
    "rate": 18,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "wconcept",
@@ -1103,8 +1150,9 @@
    "price": 64500,
    "originalPrice": 77400,
    "rate": 16,
-   "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "soldOut": true,
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "naver",
@@ -1160,11 +1208,12 @@
    "name": "레어로우 툴박스 스몰",
    "url": "https://www.musinsa.com/products/5600086",
    "image": "https://image.msscdn.net/images/goods_img/20251016/5600086/5600086_17605857857348_500.jpg",
-   "price": 37840,
+   "price": 32160,
    "originalPrice": 44000,
-   "rate": 14,
+   "rate": 27,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -1179,7 +1228,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1194,7 +1243,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1206,7 +1255,9 @@
    "originalPrice": 38000,
    "rate": 12,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1218,7 +1269,9 @@
    "originalPrice": 45000,
    "rate": 12,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1233,7 +1286,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1248,7 +1301,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1263,7 +1316,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1271,11 +1324,12 @@
    "name": "SS 조이풀 월리 토비 텀블러 473ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5642816",
    "image": "https://image.msscdn.net/images/goods_img/20251024/5642816/5642816_17616284880320_500.jpg",
-   "price": 36960,
+   "price": 31410,
    "originalPrice": 42000,
-   "rate": 12,
+   "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-23T10:06:21+09:00"
+   "firstSeen": "2026-11-23T10:06:21+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -1283,11 +1337,12 @@
    "name": "SS 조이풀 월리 행크 텀블러 532ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5642810",
    "image": "https://image.msscdn.net/images/goods_img/20251024/5642810/5642810_17616283616051_500.jpg",
-   "price": 36960,
+   "price": 31410,
    "originalPrice": 42000,
-   "rate": 12,
+   "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-23T10:06:21+09:00"
+   "firstSeen": "2026-11-23T10:06:21+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -1302,7 +1357,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1310,11 +1365,12 @@
    "name": "SS 코튼캔디 나나스 블루 텀블러 444ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5953046",
    "image": "https://image.msscdn.net/images/goods_img/20260129/5953046/5953046_17696511799185_500.jpg",
-   "price": 36080,
+   "price": 30660,
    "originalPrice": 41000,
-   "rate": 12,
+   "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -1329,7 +1385,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1341,7 +1397,9 @@
    "originalPrice": 40000,
    "rate": 12,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1349,11 +1407,12 @@
    "name": "SS 하이드로 플라스크 세이지 콜드컵 946ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5655932",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655932/5655932_17694765402026_500.jpg",
-   "price": 58080,
+   "price": 49360,
    "originalPrice": 66000,
-   "rate": 12,
+   "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -1361,11 +1420,12 @@
    "name": "SS 하이드로 플라스크 세이지 텀블러 591ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5943517",
    "image": "https://image.msscdn.net/images/goods_img/20260127/5943517/5943517_17694991272094_500.jpg",
-   "price": 53680,
+   "price": 45620,
    "originalPrice": 61000,
-   "rate": 12,
+   "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -1377,7 +1437,9 @@
    "originalPrice": 33000,
    "rate": 12,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1385,11 +1447,12 @@
    "name": "스포티 쉐이커 보틀 886ml  +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5562723",
    "image": "https://image.msscdn.net/images/goods_img/20251001/5562723/5562723_17642943653450_500.jpg",
-   "price": 29040,
+   "price": 24680,
    "originalPrice": 33000,
-   "rate": 12,
+   "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-22T19:03:36+09:00"
+   "firstSeen": "2026-11-22T19:03:36+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -1404,7 +1467,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "kakao",
@@ -1431,7 +1494,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1446,7 +1509,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1461,7 +1524,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1476,7 +1539,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1488,7 +1551,9 @@
    "originalPrice": 29000,
    "rate": 10,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1503,7 +1568,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1518,7 +1583,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1533,7 +1598,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1548,7 +1613,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1563,7 +1628,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1578,7 +1643,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1593,7 +1658,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -1608,7 +1673,7 @@
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
    "verifiedAt": "2026-11-24T10:09:50+09:00",
-   "verificationStatus": "text-only"
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -4223,11 +4288,12 @@
    "name": "JON 블랙 워드마크 보온병 480ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5648355",
    "image": "",
-   "price": 45600,
+   "price": 40800,
    "originalPrice": 48000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4239,7 +4305,9 @@
    "originalPrice": 27000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4251,7 +4319,9 @@
    "originalPrice": 33000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4263,7 +4333,9 @@
    "originalPrice": 27000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4275,7 +4347,9 @@
    "originalPrice": 40000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4287,7 +4361,9 @@
    "originalPrice": 27000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4299,7 +4375,9 @@
    "originalPrice": 32000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4307,11 +4385,12 @@
    "name": "SS 젤리덕 돔 텀블러 473ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5953044",
    "image": "",
-   "price": 44650,
+   "price": 39950,
    "originalPrice": 47000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4323,7 +4402,9 @@
    "originalPrice": 32000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4335,7 +4416,9 @@
    "originalPrice": 45000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4347,7 +4430,9 @@
    "originalPrice": 48000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4359,7 +4444,9 @@
    "originalPrice": 32000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4371,7 +4458,9 @@
    "originalPrice": 32000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4379,11 +4468,12 @@
    "name": "SS 하트풀 오왈라 트래블 콜드컵 1185ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5953154",
    "image": "",
-   "price": 57000,
+   "price": 51000,
    "originalPrice": 60000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4395,7 +4485,9 @@
    "originalPrice": 38000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4407,7 +4499,9 @@
    "originalPrice": 38000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4419,7 +4513,9 @@
    "originalPrice": 65000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4431,7 +4527,9 @@
    "originalPrice": 32000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4443,7 +4541,9 @@
    "originalPrice": 29000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4455,7 +4555,9 @@
    "originalPrice": 9900,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4463,11 +4565,12 @@
    "name": "그린 사이렌 글라스 500ml 2P 세트",
    "url": "https://www.musinsa.com/products/5583112",
    "image": "",
-   "price": 34200,
+   "price": 30600,
    "originalPrice": 36000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4479,7 +4582,9 @@
    "originalPrice": 39000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4491,7 +4596,9 @@
    "originalPrice": 38000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4499,11 +4606,12 @@
    "name": "버디 골드 블랙 볼마커 세트",
    "url": "https://www.musinsa.com/products/5600731",
    "image": "",
-   "price": 57000,
+   "price": 51000,
    "originalPrice": 60000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4511,11 +4619,12 @@
    "name": "버디 실버 그린 볼마커 세트",
    "url": "https://www.musinsa.com/products/5600730",
    "image": "",
-   "price": 57000,
+   "price": 51000,
    "originalPrice": 60000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4523,11 +4632,12 @@
    "name": "베이비포니 그리드 콜드컵 710ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5847481",
    "image": "",
-   "price": 37050,
+   "price": 33150,
    "originalPrice": 39000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4535,11 +4645,12 @@
    "name": "블랙 사이렌 투고 글라스 500ml 2P 세트",
    "url": "https://www.musinsa.com/products/5583111",
    "image": "",
-   "price": 34200,
+   "price": 30600,
    "originalPrice": 36000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4551,7 +4662,9 @@
    "originalPrice": 9900,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4559,11 +4672,12 @@
    "name": "스타벅스 하우스 장우산",
    "url": "https://www.musinsa.com/products/5583107",
    "image": "",
-   "price": 21850,
+   "price": 19550,
    "originalPrice": 23000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4571,11 +4685,12 @@
    "name": "스태카 고블렛 유리잔 2P",
    "url": "https://www.musinsa.com/products/5602485",
    "image": "",
-   "price": 25650,
+   "price": 22950,
    "originalPrice": 27000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4583,11 +4698,12 @@
    "name": "스태카 디저트 플레이트 20cm 2P",
    "url": "https://www.musinsa.com/products/5602521",
    "image": "",
-   "price": 28500,
+   "price": 25500,
    "originalPrice": 30000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4595,11 +4711,12 @@
    "name": "스태카 머그볼 260ml 2P",
    "url": "https://www.musinsa.com/products/5602524",
    "image": "",
-   "price": 26600,
+   "price": 23800,
    "originalPrice": 28000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4611,7 +4728,9 @@
    "originalPrice": 27000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4619,11 +4738,12 @@
    "name": "스태카 브런치 세트 3P",
    "url": "https://www.musinsa.com/products/5602483",
    "image": "",
-   "price": 50350,
+   "price": 45050,
    "originalPrice": 53000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4631,11 +4751,12 @@
    "name": "스태카 비기너 세트 2P",
    "url": "https://www.musinsa.com/products/5602473",
    "image": "",
-   "price": 27550,
+   "price": 24650,
    "originalPrice": 29000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4643,11 +4764,12 @@
    "name": "스태카 사각 테이블보 140x200cm",
    "url": "https://www.musinsa.com/products/5602445",
    "image": "",
-   "price": 28500,
+   "price": 25500,
    "originalPrice": 30000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4655,11 +4777,12 @@
    "name": "스태카 앞치마&주방 장갑 세트",
    "url": "https://www.musinsa.com/products/5602456",
    "image": "",
-   "price": 30400,
+   "price": 27200,
    "originalPrice": 32000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4667,11 +4790,12 @@
    "name": "스태카 원형 테이블보 90x90cm",
    "url": "https://www.musinsa.com/products/5602449",
    "image": "",
-   "price": 19000,
+   "price": 17000,
    "originalPrice": 20000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4679,11 +4803,12 @@
    "name": "스태카 키친크로스 2P",
    "url": "https://www.musinsa.com/products/5602451",
    "image": "",
-   "price": 17100,
+   "price": 15300,
    "originalPrice": 18000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4691,11 +4816,12 @@
    "name": "스태카 홈카페 세트 3P",
    "url": "https://www.musinsa.com/products/5602476",
    "image": "",
-   "price": 49400,
+   "price": 44200,
    "originalPrice": 52000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4703,11 +4829,12 @@
    "name": "시그니처 사이렌 글라스 500ml 2P 세트",
    "url": "https://www.musinsa.com/products/5583110",
    "image": "",
-   "price": 34200,
+   "price": 30600,
    "originalPrice": 36000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4715,11 +4842,12 @@
    "name": "젤리덕 하트참 콜드컵 591ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5952930",
    "image": "",
-   "price": 27550,
+   "price": 24650,
    "originalPrice": 29000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4731,7 +4859,9 @@
    "originalPrice": 25000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4743,7 +4873,9 @@
    "originalPrice": 10900,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4755,7 +4887,9 @@
    "originalPrice": 31000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4763,11 +4897,12 @@
    "name": "크림 컴프레소",
    "url": "https://www.musinsa.com/products/5596228",
    "image": "",
-   "price": 64600,
+   "price": 57800,
    "originalPrice": 68000,
-   "rate": 5,
+   "rate": 15,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00"
   },
   {
    "store": "musinsa",
@@ -4779,7 +4914,9 @@
    "originalPrice": 29000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4791,7 +4928,9 @@
    "originalPrice": 25000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4803,7 +4942,9 @@
    "originalPrice": 18000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4815,7 +4956,9 @@
    "originalPrice": 19000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "musinsa",
@@ -4827,7 +4970,9 @@
    "originalPrice": 32000,
    "rate": 5,
    "soldOut": false,
-   "firstSeen": "2026-11-25T19:00:00+09:00"
+   "firstSeen": "2026-11-25T19:00:00+09:00",
+   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -4868,10 +5013,334 @@
    "conditionalPrice": 27550,
    "conditionalLabel": "무진장 5% 쿠폰적용가",
    "offerNote": "공개 표시가 29,000원 · 무진장 5% 쿠폰적용가 27,550원 · 카카오톡 음료쿠폰 포함 · 정확 상품명 검색 1건 · 구매하기 활성",
-   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
    "verificationStatus": "verified",
-   "manualExpiresAt": "2026-11-25T04:09:50+09:00",
+   "manualExpiresAt": "2026-12-03T04:13:00+09:00",
    "manualPinned": true
+  },
+  {
+   "store": "naver",
+   "id": "12843773709",
+   "name": "SS 엘마 텀블러 473ml, 포니앤플라워",
+   "url": "https://brand.naver.com/starbucks/products/12843773709",
+   "price": 30100,
+   "rate": 30,
+   "soldOut": true,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12843759959",
+   "name": "SS 포니앤플라워 콜드컵 591ml",
+   "url": "https://brand.naver.com/starbucks/products/12843759959",
+   "price": 30800,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12664422911",
+   "name": "윈터 니트 베어리스타 키체인",
+   "url": "https://brand.naver.com/starbucks/products/12664422911",
+   "price": 18200,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "배송비 3,000원"
+  },
+  {
+   "store": "naver",
+   "id": "12664273527",
+   "name": "SS 윈터 니트 칼 텀블러 946ml, 오렌지",
+   "url": "https://brand.naver.com/starbucks/products/12664273527",
+   "price": 35700,
+   "rate": 30,
+   "soldOut": true,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12584935161",
+   "name": "조이풀 월리 피규어 키링 세트(2P)",
+   "url": "https://brand.naver.com/starbucks/products/12584935161",
+   "price": 13300,
+   "rate": 30,
+   "soldOut": true,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "배송비 3,000원"
+  },
+  {
+   "store": "naver",
+   "id": "12584857694",
+   "name": "조이풀 월리 커트러리 세트",
+   "url": "https://brand.naver.com/starbucks/products/12584857694",
+   "price": 22400,
+   "rate": 30,
+   "soldOut": true,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12584295742",
+   "name": "SS 조이풀 투고 텀블러 591ml",
+   "url": "https://brand.naver.com/starbucks/products/12584295742",
+   "price": 29400,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12584217938",
+   "name": "SS 조이풀 에셔 콜드컵 710ml",
+   "url": "https://brand.naver.com/starbucks/products/12584217938",
+   "price": 31500,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12584211555",
+   "name": "SS 조이풀 월리 토비 텀블러 473ml",
+   "url": "https://brand.naver.com/starbucks/products/12584211555",
+   "price": 29400,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12584173732",
+   "name": "SS 조이풀 다이온 콜드컵 591ml",
+   "url": "https://brand.naver.com/starbucks/products/12584173732",
+   "price": 30100,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12584154235",
+   "name": "SS 조이풀 월리 행크 텀블러 532ml",
+   "url": "https://brand.naver.com/starbucks/products/12584154235",
+   "price": 29400,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12548500602",
+   "name": "PL 포에버 미피 피규어 콜드컵 591ml",
+   "url": "https://brand.naver.com/starbucks/products/12548500602",
+   "price": 23100,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12548490384",
+   "name": "PL 포에버 미피 콜드컵 710ml",
+   "url": "https://brand.naver.com/starbucks/products/12548490384",
+   "price": 20300,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "배송비 3,000원"
+  },
+  {
+   "store": "naver",
+   "id": "12386195736",
+   "name": "SS 그로서리 마켓 조이 콜드컵 710ml",
+   "url": "https://brand.naver.com/starbucks/products/12386195736",
+   "price": 32900,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11895412920",
+   "name": "SS 하이드로 플라스크 핑크 텀블러 591ml",
+   "url": "https://brand.naver.com/starbucks/products/11895412920",
+   "price": 36400,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11895410020",
+   "name": "SS 하이드로 플라스크 세이지 콜드컵 946ml",
+   "url": "https://brand.naver.com/starbucks/products/11895410020",
+   "price": 46200,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11895405962",
+   "name": "SS 하이드로 플라스크 세이지 텀블러 591ml",
+   "url": "https://brand.naver.com/starbucks/products/11895405962",
+   "price": 42700,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11863544077",
+   "name": "SS 베베드피노 니키 스카이 콜드컵 370ml",
+   "url": "https://brand.naver.com/starbucks/products/11863544077",
+   "price": 27300,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11839756925",
+   "name": "SS 서머 브리즈 콜드컵 600ml",
+   "url": "https://brand.naver.com/starbucks/products/11839756925",
+   "price": 31500,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11635275633",
+   "name": "SS 굿포유 롤리팝 하비 콜드컵 355ml",
+   "url": "https://brand.naver.com/starbucks/products/11635275633",
+   "price": 26600,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11609212210",
+   "name": "SS 액티브 파이크 텀블러 473ml",
+   "url": "https://brand.naver.com/starbucks/products/11609212210",
+   "price": 28700,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12584795346",
+   "name": "조이풀 월리 베어리스타 인형",
+   "url": "https://brand.naver.com/starbucks/products/12584795346",
+   "price": 28000,
+   "rate": 20,
+   "soldOut": true,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11106191947",
+   "name": "SS 플리퍼 사이렌 텀블러 591ml",
+   "url": "https://brand.naver.com/starbucks/products/11106191947",
+   "price": 32800,
+   "rate": 20,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "10823476170",
+   "name": "JON 보온병 480ml, 블랙 워드마크",
+   "url": "https://brand.naver.com/starbucks/products/10823476170",
+   "price": 38400,
+   "rate": 20,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "12214853571",
+   "name": "SS 단테 텀블러 710ml, 웜피치",
+   "url": "https://brand.naver.com/starbucks/products/12214853571",
+   "price": 44100,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11677233093",
+   "name": "SS 나수 텀블러 355ml, 시그니처",
+   "url": "https://brand.naver.com/starbucks/products/11677233093",
+   "price": 30600,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "naver",
+   "id": "11677137152",
+   "name": "SS 콩코드 텀블러 591ml, 시그니처",
+   "url": "https://brand.naver.com/starbucks/products/11677137152",
+   "price": 37800,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "offerNote": "무료배송"
   }
  ]
 }
