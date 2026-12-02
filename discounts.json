@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T15:10:24+09:00",
+ "updatedAt": "2026-12-02T19:12:07+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -230,9 +230,9 @@
    "price": 12410,
    "originalPrice": 20000,
    "rate": 38,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-22T19:03:36+09:00",
-   "verifiedAt": "2026-12-02T10:13:00+09:00"
+   "verifiedAt": "2026-12-02T19:12:07+09:00"
   },
   {
    "store": "musinsa",
@@ -254,12 +254,12 @@
    "name": "워시드 블루 사이렌 글라스 500ml",
    "url": "https://www.musinsa.com/products/6545499",
    "image": "",
-   "price": 11430,
+   "price": 9630,
    "originalPrice": 18000,
-   "rate": 37,
-   "soldOut": false,
+   "rate": 47,
+   "soldOut": true,
    "firstSeen": "2026-11-25T19:00:00+09:00",
-   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verifiedAt": "2026-12-02T19:12:07+09:00",
    "verificationStatus": "unverified"
   },
   {
@@ -1045,12 +1045,12 @@
    "name": "애니버서리 엘마 텀블러 473ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5655939",
    "image": "https://image.msscdn.net/images/goods_img/20251028/5655939/5655939_17616466482912_500.jpg",
-   "price": 32760,
+   "price": 27840,
    "originalPrice": 42000,
-   "rate": 22,
-   "soldOut": false,
+   "rate": 34,
+   "soldOut": true,
    "firstSeen": "2026-11-22T19:03:36+09:00",
-   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verifiedAt": "2026-12-02T19:12:07+09:00",
    "verificationStatus": "unverified"
   },
   {
@@ -1767,12 +1767,12 @@
    "name": "스태카 홈카페 세트 3P",
    "url": "https://www.musinsa.com/products/5602476",
    "image": "",
-   "price": 44200,
+   "price": 49400,
    "originalPrice": 52000,
-   "rate": 15,
+   "rate": 5,
    "soldOut": false,
    "firstSeen": "2026-11-25T19:00:00+09:00",
-   "verifiedAt": "2026-12-02T10:13:00+09:00"
+   "verifiedAt": "2026-12-02T19:12:07+09:00"
   },
   {
    "store": "musinsa",
@@ -1806,12 +1806,12 @@
    "name": "크림 컴프레소",
    "url": "https://www.musinsa.com/products/5596228",
    "image": "",
-   "price": 57800,
+   "price": 64600,
    "originalPrice": 68000,
-   "rate": 15,
+   "rate": 5,
    "soldOut": false,
    "firstSeen": "2026-11-25T19:00:00+09:00",
-   "verifiedAt": "2026-12-02T10:13:00+09:00"
+   "verifiedAt": "2026-12-02T19:12:07+09:00"
   },
   {
    "store": "wconcept",
@@ -1964,10 +1964,10 @@
    "price": 37840,
    "originalPrice": 43000,
    "rate": 12,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-24T10:09:50+09:00",
    "imageStatus": "not-collected-by-request",
-   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verifiedAt": "2026-12-02T19:12:07+09:00",
    "verificationStatus": "unverified"
   },
   {
@@ -1991,12 +1991,12 @@
    "name": "SS 포지티브 샤인 텀블러 473ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5996367",
    "image": "https://image.msscdn.net/images/goods_img/20260209/5996367/5996367_17706113641772_500.jpg",
-   "price": 35200,
+   "price": 29920,
    "originalPrice": 40000,
-   "rate": 12,
-   "soldOut": false,
+   "rate": 25,
+   "soldOut": true,
    "firstSeen": "2026-11-22T19:03:36+09:00",
-   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verifiedAt": "2026-12-02T19:12:07+09:00",
    "verificationStatus": "unverified"
   },
   {
@@ -2741,8 +2741,9 @@
    "price": 46996,
    "originalPrice": 51000,
    "rate": 7,
-   "soldOut": true,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
+   "soldOut": false,
+   "firstSeen": "2026-11-30T13:31:27+09:00",
+   "verifiedAt": "2026-12-02T19:12:07+09:00"
   },
   {
    "store": "wconcept",
@@ -4982,12 +4983,12 @@
    "name": "SS 젤리덕 블루 텀블러 355ml +텀블러음료쿠폰(카톡발송)",
    "url": "https://www.musinsa.com/products/5953057",
    "image": "",
-   "price": 30400,
+   "price": 27200,
    "originalPrice": 32000,
-   "rate": 5,
-   "soldOut": false,
+   "rate": 15,
+   "soldOut": true,
    "firstSeen": "2026-11-25T19:00:00+09:00",
-   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verifiedAt": "2026-12-02T19:12:07+09:00",
    "verificationStatus": "unverified"
   },
   {
@@ -5178,12 +5179,12 @@
    "name": "스태카 미니 딥 플레이트 15cm 2P",
    "url": "https://www.musinsa.com/products/5602516",
    "image": "",
-   "price": 25650,
+   "price": 22950,
    "originalPrice": 27000,
-   "rate": 5,
-   "soldOut": false,
+   "rate": 15,
+   "soldOut": true,
    "firstSeen": "2026-11-25T19:00:00+09:00",
-   "verifiedAt": "2026-11-24T10:09:50+09:00",
+   "verifiedAt": "2026-12-02T19:12:07+09:00",
    "verificationStatus": "unverified"
   },
   {
