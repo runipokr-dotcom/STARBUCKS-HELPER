@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T07:18:42+09:00",
+ "updatedAt": "2026-12-04T19:09:20+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -252,9 +252,9 @@
    "url": "https://brand.naver.com/starbucks/products/11839756925",
    "price": 31500,
    "rate": 30,
-   "soldOut": true,
+   "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
-   "verifiedAt": "2026-12-03T19:00:00+09:00",
+   "verifiedAt": "2026-12-04T19:09:20+09:00",
    "offerNote": "무료배송"
   },
   {
@@ -483,8 +483,9 @@
    "price": 19904,
    "originalPrice": 27000,
    "rate": 26,
-   "soldOut": true,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
+   "soldOut": false,
+   "firstSeen": "2026-11-30T13:31:27+09:00",
+   "verifiedAt": "2026-12-04T19:09:20+09:00"
   },
   {
    "store": "wconcept",
@@ -1004,8 +1005,9 @@
    "price": 41000,
    "originalPrice": 49200,
    "rate": 16,
-   "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "soldOut": true,
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verifiedAt": "2026-12-04T19:09:20+09:00"
   },
   {
    "store": "wconcept",
@@ -3181,8 +3183,9 @@
    "price": 52525,
    "originalPrice": 57000,
    "rate": 7,
-   "soldOut": true,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
+   "soldOut": false,
+   "firstSeen": "2026-11-30T13:31:27+09:00",
+   "verifiedAt": "2026-12-04T19:09:20+09:00"
   },
   {
    "store": "wconcept",
@@ -3193,8 +3196,9 @@
    "price": 49761,
    "originalPrice": 54000,
    "rate": 7,
-   "soldOut": true,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
+   "soldOut": false,
+   "firstSeen": "2026-11-30T13:31:27+09:00",
+   "verifiedAt": "2026-12-04T19:09:20+09:00"
   },
   {
    "store": "wconcept",
@@ -3683,11 +3687,12 @@
    "name": "베스트오브럭 도시락+텀블러 세트(핑크)",
    "url": "https://brand.naver.com/starbucks/products/13798486192",
    "image": "https://shop-phinf.pstatic.net/20261012_93/1791787000933VEJDa_PNG/24120966758262908_328726414.png?type=o1000",
-   "price": 90250,
+   "price": 95000,
    "originalPrice": 95000,
-   "rate": 5,
+   "rate": 0,
    "soldOut": true,
-   "firstSeen": "2026-11-05T13:46:21+09:00"
+   "firstSeen": "2026-11-05T13:46:21+09:00",
+   "verifiedAt": "2026-12-04T19:09:20+09:00"
   },
   {
    "store": "musinsa",
