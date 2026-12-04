@@ -61,9 +61,9 @@
    "price": 18000,
    "originalPrice": 36000,
    "rate": 50,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-10T19:32:46+09:00",
-   "verifiedAt": "2026-12-03T19:00:00+09:00"
+   "verifiedAt": "2026-12-04T10:00:00+09:00"
   },
   {
    "store": "naver",
@@ -3670,11 +3670,12 @@
    "name": "베스트오브럭 도시락+텀블러 세트(그린)",
    "url": "https://brand.naver.com/starbucks/products/13798491617",
    "image": "https://shop-phinf.pstatic.net/20261012_278/1791786914720PPetN_PNG/136698634466147469_2061425890.png?type=o1000",
-   "price": 90250,
+   "price": 95000,
    "originalPrice": 95000,
-   "rate": 5,
+   "rate": 0,
    "soldOut": true,
-   "firstSeen": "2026-11-05T13:46:21+09:00"
+   "firstSeen": "2026-11-05T13:46:21+09:00",
+   "verifiedAt": "2026-12-04T10:00:00+09:00"
   },
   {
    "store": "naver",
