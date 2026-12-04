@@ -1,21 +1,21 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T19:09:20+09:00",
+ "updatedAt": "2026-12-04T20:40:47+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": true,
-   "checkedAt": "2026-12-04T07:18:42+09:00",
-   "lastSuccessAt": "2026-12-04T07:18:42+09:00",
-   "scanned": 268,
+   "checkedAt": "2026-12-04T20:40:47+09:00",
+   "lastSuccessAt": "2026-12-04T20:40:47+09:00",
+   "scanned": 265,
    "discounted": 1,
    "error": ""
   },
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-04T07:18:42+09:00",
-   "lastSuccessAt": "2026-12-04T07:18:42+09:00",
+   "checkedAt": "2026-12-04T20:40:47+09:00",
+   "lastSuccessAt": "2026-12-04T20:40:47+09:00",
    "scanned": 327,
    "discounted": 0,
    "error": ""
@@ -23,17 +23,17 @@
   "wconcept": {
    "name": "W컨셉",
    "ok": true,
-   "checkedAt": "2026-12-04T07:18:42+09:00",
-   "lastSuccessAt": "2026-12-04T07:18:42+09:00",
-   "scanned": 297,
-   "discounted": 247,
+   "checkedAt": "2026-12-04T20:40:47+09:00",
+   "lastSuccessAt": "2026-12-04T20:40:47+09:00",
+   "scanned": 298,
+   "discounted": 248,
    "error": ""
   },
   "kakao": {
    "name": "카카오 선물하기",
    "ok": true,
-   "checkedAt": "2026-12-04T07:18:42+09:00",
-   "lastSuccessAt": "2026-12-04T07:18:42+09:00",
+   "checkedAt": "2026-12-04T20:40:47+09:00",
+   "lastSuccessAt": "2026-12-04T20:40:47+09:00",
    "scanned": 94,
    "discounted": 2,
    "error": ""
@@ -41,11 +41,11 @@
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-04T07:18:42+09:00",
+   "checkedAt": "2026-12-04T20:40:47+09:00",
    "lastSuccessAt": "2026-12-02T10:13:00+09:00",
    "scanned": 357,
    "discounted": 53,
-   "error": "네이버 Work 스냅샷이 68시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 82시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-01T10:21:35+09:00",
    "offerType": "fixed"
@@ -2030,7 +2030,7 @@
    "price": 20273,
    "originalPrice": 22000,
    "rate": 7,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
@@ -3669,6 +3669,38 @@
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
+   "store": "wconcept",
+   "id": "307672131",
+   "name": "핸드메이드 니트 백",
+   "url": "https://www.wconcept.co.kr/Product/307672131",
+   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/31/307672131_LB56768.jpg",
+   "price": 29488,
+   "originalPrice": 32000,
+   "rate": 7,
+   "soldOut": false,
+   "firstSeen": "2026-12-04T20:40:47+09:00"
+  },
+  {
+   "store": "musinsa",
+   "id": "6347243",
+   "name": "SS 시그니처 포포 텀블러 296ml",
+   "url": "https://www.musinsa.com/products/6347243",
+   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/83/308516983_OG94899.jpg",
+   "price": 29000,
+   "originalPrice": 29000,
+   "rate": 0,
+   "soldOut": false,
+   "firstSeen": "2026-11-17T14:45:00+09:00",
+   "offerType": "listed",
+   "conditionalPrice": 27550,
+   "conditionalLabel": "무진장 5% 쿠폰적용가",
+   "offerNote": "공개 표시가 29,000원 · 무진장 5% 쿠폰적용가 27,550원 · 카카오톡 음료쿠폰 포함 · 정확 상품명 검색 1건 · 구매하기 활성",
+   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "verificationStatus": "unverified",
+   "manualExpiresAt": "2026-12-03T04:13:00+09:00",
+   "manualPinned": true
+  },
+  {
    "store": "naver",
    "id": "13798491617",
    "name": "베스트오브럭 도시락+텀블러 세트(그린)",
@@ -3693,26 +3725,6 @@
    "soldOut": true,
    "firstSeen": "2026-11-05T13:46:21+09:00",
    "verifiedAt": "2026-12-04T19:09:20+09:00"
-  },
-  {
-   "store": "musinsa",
-   "id": "6347243",
-   "name": "SS 시그니처 포포 텀블러 296ml",
-   "url": "https://www.musinsa.com/products/6347243",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/83/308516983_OG94899.jpg",
-   "price": 29000,
-   "originalPrice": 29000,
-   "rate": 0,
-   "soldOut": false,
-   "firstSeen": "2026-11-17T14:45:00+09:00",
-   "offerType": "listed",
-   "conditionalPrice": 27550,
-   "conditionalLabel": "무진장 5% 쿠폰적용가",
-   "offerNote": "공개 표시가 29,000원 · 무진장 5% 쿠폰적용가 27,550원 · 카카오톡 음료쿠폰 포함 · 정확 상품명 검색 1건 · 구매하기 활성",
-   "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "verificationStatus": "unverified",
-   "manualExpiresAt": "2026-12-03T04:13:00+09:00",
-   "manualPinned": true
   }
  ]
 }
