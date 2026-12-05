@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-05T02:26:47+09:00",
+ "updatedAt": "2026-12-05T10:09:22+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -252,9 +252,9 @@
    "url": "https://brand.naver.com/starbucks/products/11839756925",
    "price": 31500,
    "rate": 30,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-12-02T10:13:00+09:00",
-   "verifiedAt": "2026-12-04T19:09:20+09:00",
+   "verifiedAt": "2026-12-05T10:09:22+09:00",
    "offerNote": "무료배송"
   },
   {
