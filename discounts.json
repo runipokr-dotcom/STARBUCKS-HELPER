@@ -3692,12 +3692,12 @@
    "soldOut": false,
    "firstSeen": "2026-11-17T14:45:00+09:00",
    "offerType": "listed",
-   "conditionalPrice": 27550,
-   "conditionalLabel": "무진장 5% 쿠폰적용가",
-   "offerNote": "공개 표시가 29,000원 · 무진장 5% 쿠폰적용가 27,550원 · 카카오톡 음료쿠폰 포함 · 정확 상품명 검색 1건 · 구매하기 활성",
-   "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "verificationStatus": "unverified",
-   "manualExpiresAt": "2026-12-03T04:13:00+09:00",
+   "conditionalPrice": 26970,
+   "conditionalLabel": "로그인 계정별 나의 할인가",
+   "offerNote": "공개 표시가 29,000원 · 로그인 계정별 나의 할인가 26,970원(계정 조건부) · 카카오톡 음료쿠폰 포함 · 정확 상품명 검색 1건 · 구매하기 활성 · 전 품목 무료배송(일부 상품·도서산간 제외)",
+   "verifiedAt": "2026-12-05T10:09:22+09:00",
+   "verificationStatus": "verified",
+   "manualExpiresAt": "2026-12-06T04:09:22+09:00",
    "manualPinned": true
   },
   {
