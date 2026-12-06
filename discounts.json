@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T02:30:26+09:00",
+ "updatedAt": "2026-12-06T13:18:22+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": true,
-   "checkedAt": "2026-12-06T02:30:26+09:00",
-   "lastSuccessAt": "2026-12-06T02:30:26+09:00",
+   "checkedAt": "2026-12-06T13:18:22+09:00",
+   "lastSuccessAt": "2026-12-06T13:18:22+09:00",
    "scanned": 265,
    "discounted": 1,
    "error": ""
@@ -14,8 +14,8 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-06T02:30:26+09:00",
-   "lastSuccessAt": "2026-12-06T02:30:26+09:00",
+   "checkedAt": "2026-12-06T13:18:22+09:00",
+   "lastSuccessAt": "2026-12-06T13:18:22+09:00",
    "scanned": 327,
    "discounted": 0,
    "error": ""
@@ -23,8 +23,8 @@
   "wconcept": {
    "name": "W컨셉",
    "ok": true,
-   "checkedAt": "2026-12-06T02:30:26+09:00",
-   "lastSuccessAt": "2026-12-06T02:30:26+09:00",
+   "checkedAt": "2026-12-06T13:18:22+09:00",
+   "lastSuccessAt": "2026-12-06T13:18:22+09:00",
    "scanned": 298,
    "discounted": 248,
    "error": ""
@@ -32,8 +32,8 @@
   "kakao": {
    "name": "카카오 선물하기",
    "ok": true,
-   "checkedAt": "2026-12-06T02:30:26+09:00",
-   "lastSuccessAt": "2026-12-06T02:30:26+09:00",
+   "checkedAt": "2026-12-06T13:18:22+09:00",
+   "lastSuccessAt": "2026-12-06T13:18:22+09:00",
    "scanned": 94,
    "discounted": 2,
    "error": ""
@@ -41,11 +41,11 @@
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-06T02:30:26+09:00",
+   "checkedAt": "2026-12-06T13:18:22+09:00",
    "lastSuccessAt": "2026-12-02T10:13:00+09:00",
    "scanned": 357,
    "discounted": 53,
-   "error": "네이버 Work 스냅샷이 112시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 122시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-01T10:21:35+09:00",
    "offerType": "fixed"
@@ -3696,7 +3696,7 @@
    "conditionalLabel": "로그인 계정별 나의 할인가",
    "offerNote": "공개 표시가 29,000원 · 로그인 계정별 나의 할인가 26,970원(계정 조건부) · 카카오톡 음료쿠폰 포함 · 정확 상품명 검색 1건 · 구매하기 활성 · 전 품목 무료배송(일부 상품·도서산간 제외)",
    "verifiedAt": "2026-12-05T10:09:22+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualExpiresAt": "2026-12-06T04:09:22+09:00",
    "manualPinned": true
   },
