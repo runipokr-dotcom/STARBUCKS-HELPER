@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T07:08:46+09:00",
+ "updatedAt": "2026-12-08T17:36:10+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": false,
-   "checkedAt": "2026-12-08T07:08:46+09:00",
+   "checkedAt": "2026-12-08T17:36:10+09:00",
    "lastSuccessAt": "2026-12-07T02:27:56+09:00",
    "scanned": 265,
    "discounted": 1,
@@ -14,38 +14,38 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-08T07:08:46+09:00",
-   "lastSuccessAt": "2026-12-08T07:08:46+09:00",
-   "scanned": 327,
+   "checkedAt": "2026-12-08T17:36:10+09:00",
+   "lastSuccessAt": "2026-12-08T17:36:10+09:00",
+   "scanned": 317,
    "discounted": 0,
    "error": ""
   },
   "wconcept": {
    "name": "W컨셉",
    "ok": true,
-   "checkedAt": "2026-12-08T07:08:46+09:00",
-   "lastSuccessAt": "2026-12-08T07:08:46+09:00",
-   "scanned": 298,
-   "discounted": 248,
+   "checkedAt": "2026-12-08T17:36:10+09:00",
+   "lastSuccessAt": "2026-12-08T17:36:10+09:00",
+   "scanned": 289,
+   "discounted": 240,
    "error": ""
   },
   "kakao": {
    "name": "카카오 선물하기",
    "ok": true,
-   "checkedAt": "2026-12-08T07:08:46+09:00",
-   "lastSuccessAt": "2026-12-08T07:08:46+09:00",
-   "scanned": 93,
+   "checkedAt": "2026-12-08T17:36:10+09:00",
+   "lastSuccessAt": "2026-12-08T17:36:10+09:00",
+   "scanned": 94,
    "discounted": 3,
    "error": ""
   },
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-08T07:08:46+09:00",
+   "checkedAt": "2026-12-08T17:36:10+09:00",
    "lastSuccessAt": "2026-12-02T10:13:00+09:00",
    "scanned": 357,
    "discounted": 53,
-   "error": "네이버 Work 스냅샷이 164시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 175시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-01T10:21:35+09:00",
    "offerType": "fixed"
@@ -1158,18 +1158,6 @@
   },
   {
    "store": "wconcept",
-   "id": "308803711",
-   "name": "SS 골프 러피 텀블러 710ml",
-   "url": "https://www.wconcept.co.kr/Product/308803711",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/11/308803711_JI93302.jpg",
-   "price": 45153,
-   "originalPrice": 49000,
-   "rate": 7,
-   "soldOut": true,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
-  },
-  {
-   "store": "wconcept",
    "id": "307488932",
    "name": "SS 그린 데비 머그 414ml",
    "url": "https://www.wconcept.co.kr/Product/307488932",
@@ -1189,7 +1177,7 @@
    "price": 54368,
    "originalPrice": 59000,
    "rate": 7,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
@@ -1262,18 +1250,6 @@
    "originalPrice": 39000,
    "rate": 7,
    "soldOut": false,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
-  },
-  {
-   "store": "wconcept",
-   "id": "308670151",
-   "name": "SS 서머 클로버 텀블러 201ml",
-   "url": "https://www.wconcept.co.kr/Product/308670151",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/51/308670151_IW70817.jpg",
-   "price": 30409,
-   "originalPrice": 33000,
-   "rate": 7,
-   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
@@ -1675,30 +1651,6 @@
   },
   {
    "store": "wconcept",
-   "id": "309043959",
-   "name": "SS 파머스마켓 단테 텀블러 355ml",
-   "url": "https://www.wconcept.co.kr/Product/309043959",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/59/309043959_WJ72132.jpg",
-   "price": 40546,
-   "originalPrice": 44000,
-   "rate": 7,
-   "soldOut": true,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
-  },
-  {
-   "store": "wconcept",
-   "id": "309043963",
-   "name": "SS 파머스마켓 단테 텀블러 591ml",
-   "url": "https://www.wconcept.co.kr/Product/309043963",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/63/309043963_YG23647.jpg",
-   "price": 43310,
-   "originalPrice": 47000,
-   "rate": 7,
-   "soldOut": true,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
-  },
-  {
-   "store": "wconcept",
    "id": "309043943",
    "name": "SS 파머스마켓 데비 텀블러 473ml",
    "url": "https://www.wconcept.co.kr/Product/309043943",
@@ -1815,18 +1767,6 @@
    "originalPrice": 44000,
    "rate": 7,
    "soldOut": false,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
-  },
-  {
-   "store": "wconcept",
-   "id": "308209687",
-   "name": "SS 포지티브 샤인 텀블러 473ml",
-   "url": "https://www.wconcept.co.kr/Product/308209687",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/87/308209687_UD54437.jpg",
-   "price": 36860,
-   "originalPrice": 40000,
-   "rate": 7,
-   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
@@ -2030,7 +1970,7 @@
    "price": 41467,
    "originalPrice": 45000,
    "rate": 7,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
@@ -2198,7 +2138,7 @@
    "price": 41467,
    "originalPrice": 45000,
    "rate": 7,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-30T13:31:27+09:00"
   },
   {
@@ -2912,30 +2852,6 @@
   },
   {
    "store": "wconcept",
-   "id": "308631113",
-   "name": "워시드 블루 베어리스타 키체인 (딥)",
-   "url": "https://www.wconcept.co.kr/Product/308631113",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/13/308631113_KW16151.jpg",
-   "price": 25802,
-   "originalPrice": 28000,
-   "rate": 7,
-   "soldOut": false,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
-  },
-  {
-   "store": "wconcept",
-   "id": "308630012",
-   "name": "워시드 블루 사이렌 글라스 500ml",
-   "url": "https://www.wconcept.co.kr/Product/308630012",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/12/308630012_HP54594.jpg",
-   "price": 16587,
-   "originalPrice": 18000,
-   "rate": 7,
-   "soldOut": false,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
-  },
-  {
-   "store": "wconcept",
    "id": "308631115",
    "name": "워시드 블루 파우치",
    "url": "https://www.wconcept.co.kr/Product/308631115",
@@ -3280,18 +3196,6 @@
    "image": "https://product-image.wconcept.co.kr/productimg/image/img9/63/307541563_IL55456.jpg",
    "price": 23959,
    "originalPrice": 26000,
-   "rate": 7,
-   "soldOut": false,
-   "firstSeen": "2026-11-30T13:31:27+09:00"
-  },
-  {
-   "store": "wconcept",
-   "id": "308474364",
-   "name": "토이 스토리 시리얼 볼 450ml",
-   "url": "https://www.wconcept.co.kr/Product/308474364",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/64/308474364_DK45162.jpg",
-   "price": 23037,
-   "originalPrice": 25000,
    "rate": 7,
    "soldOut": false,
    "firstSeen": "2026-11-30T13:31:27+09:00"
