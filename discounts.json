@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T17:36:10+09:00",
+ "updatedAt": "2026-12-08T19:29:42+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -1005,9 +1005,9 @@
    "price": 41000,
    "originalPrice": 49200,
    "rate": 16,
-   "soldOut": true,
+   "soldOut": false,
    "firstSeen": "2026-11-10T19:32:46+09:00",
-   "verifiedAt": "2026-12-04T19:09:20+09:00"
+   "verifiedAt": "2026-12-08T19:29:02+09:00"
   },
   {
    "store": "kakao",
