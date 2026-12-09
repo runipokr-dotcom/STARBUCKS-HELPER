@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T16:57:08+09:00",
+ "updatedAt": "2026-12-10T08:42:53+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": false,
-   "checkedAt": "2026-12-09T16:57:08+09:00",
+   "checkedAt": "2026-12-10T08:42:53+09:00",
    "lastSuccessAt": "2026-12-07T02:27:56+09:00",
    "scanned": 265,
    "discounted": 1,
@@ -14,8 +14,8 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-09T16:57:08+09:00",
-   "lastSuccessAt": "2026-12-09T16:57:08+09:00",
+   "checkedAt": "2026-12-10T08:42:53+09:00",
+   "lastSuccessAt": "2026-12-10T08:42:53+09:00",
    "scanned": 305,
    "discounted": 0,
    "error": ""
@@ -23,8 +23,8 @@
   "wconcept": {
    "name": "W컨셉",
    "ok": true,
-   "checkedAt": "2026-12-09T16:57:08+09:00",
-   "lastSuccessAt": "2026-12-09T16:57:08+09:00",
+   "checkedAt": "2026-12-10T08:42:53+09:00",
+   "lastSuccessAt": "2026-12-10T08:42:53+09:00",
    "scanned": 286,
    "discounted": 237,
    "error": ""
@@ -32,8 +32,8 @@
   "kakao": {
    "name": "카카오 선물하기",
    "ok": true,
-   "checkedAt": "2026-12-09T16:57:08+09:00",
-   "lastSuccessAt": "2026-12-09T16:57:08+09:00",
+   "checkedAt": "2026-12-10T08:42:53+09:00",
+   "lastSuccessAt": "2026-12-10T08:42:53+09:00",
    "scanned": 94,
    "discounted": 3,
    "error": ""
@@ -41,11 +41,11 @@
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-09T16:57:08+09:00",
+   "checkedAt": "2026-12-10T08:42:53+09:00",
    "lastSuccessAt": "2026-12-02T10:13:00+09:00",
    "scanned": 357,
    "discounted": 53,
-   "error": "네이버 Work 스냅샷이 198시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 214시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-01T10:21:35+09:00",
    "offerType": "fixed"
@@ -639,7 +639,7 @@
    "url": "https://gift.kakao.com/product/13435591",
    "image": "https://img1.kakaocdn.net/thumb/C305x305@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261119172512_607e0b11235f4f2a9efb58407abafa3b.png",
    "price": 22400,
-   "originalPrice": 28000,
+   "originalPrice": 0,
    "rate": 20,
    "soldOut": false,
    "firstSeen": "2026-12-07T02:27:56+09:00"
@@ -1016,7 +1016,7 @@
    "url": "https://gift.kakao.com/product/10586126",
    "image": "https://img1.kakaocdn.net/thumb/C305x305@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261207085752_121e2acaa7344c1f9c0f97b13b88e2db.png",
    "price": 35700,
-   "originalPrice": 42000,
+   "originalPrice": 0,
    "rate": 15,
    "soldOut": false,
    "firstSeen": "2026-12-07T02:27:56+09:00"
@@ -1052,7 +1052,7 @@
    "url": "https://gift.kakao.com/product/2244072",
    "image": "https://img1.kakaocdn.net/thumb/C305x305@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261207084158_5dd4dc7a630e4bb3b0ee093484b91251.png",
    "price": 30800,
-   "originalPrice": 35000,
+   "originalPrice": 0,
    "rate": 12,
    "soldOut": false,
    "firstSeen": "2026-12-07T02:27:56+09:00"
