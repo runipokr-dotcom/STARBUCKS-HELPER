@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T08:42:53+09:00",
+ "updatedAt": "2026-12-10T10:10:16+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -44,7 +44,7 @@
    "checkedAt": "2026-12-10T08:42:53+09:00",
    "lastSuccessAt": "2026-12-02T10:13:00+09:00",
    "scanned": 357,
-   "discounted": 53,
+   "discounted": 71,
    "error": "네이버 Work 스냅샷이 214시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-01T10:21:35+09:00",
@@ -219,7 +219,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 38000
   },
   {
    "store": "naver",
@@ -303,7 +304,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 43000
   },
   {
    "store": "naver",
@@ -315,7 +317,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 45000
   },
   {
    "store": "naver",
@@ -351,7 +354,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 42000
   },
   {
    "store": "naver",
@@ -375,7 +379,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 66000
   },
   {
    "store": "naver",
@@ -387,7 +392,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 61000
   },
   {
    "store": "naver",
@@ -399,7 +405,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-03T19:00:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 52000
   },
   {
    "store": "naver",
@@ -411,7 +418,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "배송비 3,000원"
+   "offerNote": "배송비 3,000원",
+   "originalPrice": 26000
   },
   {
    "store": "naver",
@@ -654,7 +662,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 48000
   },
   {
    "store": "naver",
@@ -666,7 +675,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 41000
   },
   {
    "store": "naver",
@@ -3605,6 +3615,240 @@
    "soldOut": true,
    "firstSeen": "2026-11-05T13:46:21+09:00",
    "verifiedAt": "2026-12-04T19:09:20+09:00"
+  },
+  {
+   "store": "naver",
+   "id": "9177462917",
+   "name": "SS 콩코드 텀블러 591ml, 하우스",
+   "url": "https://brand.naver.com/starbucks/products/9177462917",
+   "originalPrice": 36000,
+   "price": 32400,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "9216832600",
+   "name": "SS 팬시 텀블러 355ml, 하우스",
+   "url": "https://brand.naver.com/starbucks/products/9216832600",
+   "originalPrice": 32000,
+   "price": 28800,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "10614733602",
+   "name": "SS 데비 텀블러 473ml, 블랙 매트",
+   "url": "https://brand.naver.com/starbucks/products/10614733602",
+   "originalPrice": 34000,
+   "price": 30600,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "5974982032",
+   "name": "사이렌 머그 355ml 그린 도트",
+   "url": "https://brand.naver.com/starbucks/products/5974982032",
+   "originalPrice": 13000,
+   "price": 11700,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "6576890067",
+   "name": "SS 뉴트럴 밸류 텀블러 473ml",
+   "url": "https://brand.naver.com/starbucks/products/6576890067",
+   "originalPrice": 33000,
+   "price": 29700,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "9216852728",
+   "name": "SS 나수 텀블러 355ml, 하우스",
+   "url": "https://brand.naver.com/starbucks/products/9216852728",
+   "originalPrice": 32000,
+   "price": 28800,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "5974975163",
+   "name": "사이렌 머그 237ml 그린 도트",
+   "url": "https://brand.naver.com/starbucks/products/5974975163",
+   "originalPrice": 11000,
+   "price": 9900,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "11677131083",
+   "name": "SS 엘마 텀블러 473ml, 시그니처",
+   "url": "https://brand.naver.com/starbucks/products/11677131083",
+   "originalPrice": 40000,
+   "price": 36000,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "10280244995",
+   "name": "사이렌 글라스 500ml (2P) 기프팅",
+   "url": "https://brand.naver.com/starbucks/products/10280244995",
+   "originalPrice": 28000,
+   "price": 25200,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "13088073043",
+   "name": "그린 사이렌 머그 세트 180ml (2P)",
+   "url": "https://brand.naver.com/starbucks/products/13088073043",
+   "originalPrice": 29000,
+   "price": 26100,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "11677189195",
+   "name": "SS 단테 텀블러 710ml, 시그니처",
+   "url": "https://brand.naver.com/starbucks/products/11677189195",
+   "originalPrice": 49000,
+   "price": 44100,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "10280260910",
+   "name": "사이렌 글라스볼 우드스푼세트",
+   "url": "https://brand.naver.com/starbucks/products/10280260910",
+   "originalPrice": 19000,
+   "price": 17100,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "11519190857",
+   "name": "SS 데비 머그 414ml, 민트",
+   "url": "https://brand.naver.com/starbucks/products/11519190857",
+   "originalPrice": 27000,
+   "price": 24300,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "12664251615",
+   "name": "SS 윈터 니트 칼 텀블러 946ml, 핑크",
+   "url": "https://brand.naver.com/starbucks/products/12664251615",
+   "originalPrice": 51000,
+   "price": 35700,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "12543490328",
+   "name": "스태카 컬러 머그볼 260ml 3P",
+   "url": "https://brand.naver.com/starbucks/products/12543490328",
+   "originalPrice": 42000,
+   "price": 37800,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "11240427370",
+   "name": "스타벅스 데일리 쉐이커 700ml",
+   "url": "https://brand.naver.com/starbucks/products/11240427370",
+   "originalPrice": 15000,
+   "price": 13500,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "13292861820",
+   "name": "사이렌 미니 글라스 세트 250ml (2P)",
+   "url": "https://brand.naver.com/starbucks/products/13292861820",
+   "originalPrice": 27000,
+   "price": 24300,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
+  },
+  {
+   "store": "naver",
+   "id": "13895082050",
+   "name": "[각인] SS 블랙 매트 엘마 텀블러 473ml + 쇼핑백 SET",
+   "url": "https://brand.naver.com/starbucks/products/13895082050",
+   "originalPrice": 40000,
+   "price": 38000,
+   "rate": 5,
+   "soldOut": false,
+   "firstSeen": "2026-12-10T10:10:16+09:00",
+   "verifiedAt": "2026-12-10T10:10:16+09:00",
+   "verificationStatus": "verified"
   }
  ]
 }
