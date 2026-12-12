@@ -1075,7 +1075,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "originalPrice": 42000
   },
   {
    "store": "naver",
