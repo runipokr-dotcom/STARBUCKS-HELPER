@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T12:14:00+09:00",
+ "updatedAt": "2026-12-15T12:18:00+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -272,9 +272,9 @@
    "url": "https://brand.naver.com/starbucks/products/11895405962",
    "price": 42700,
    "rate": 30,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-12-02T10:13:00+09:00",
-   "verifiedAt": "2026-12-02T10:13:00+09:00",
+   "verifiedAt": "2026-12-15T12:18:00+09:00",
    "offerNote": "무료배송",
    "originalPrice": 61000
   },
@@ -1359,6 +1359,58 @@
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-10T19:11:26+09:00",
    "offerNote": "배송비 3,000원"
+  },
+  {
+   "store": "naver",
+   "id": "11240344346",
+   "name": "사이렌 글라스 500ml (2P) 핸들",
+   "url": "https://brand.naver.com/starbucks/products/11240344346",
+   "price": 18000,
+   "originalPrice": 20000,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-15T12:18:00+09:00",
+   "verifiedAt": "2026-12-15T12:18:00+09:00",
+   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
+  },
+  {
+   "store": "naver",
+   "id": "11519188684",
+   "name": "SS 데비 머그 414ml, 그린",
+   "url": "https://brand.naver.com/starbucks/products/11519188684",
+   "price": 24300,
+   "originalPrice": 27000,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-15T12:18:00+09:00",
+   "verifiedAt": "2026-12-15T12:18:00+09:00",
+   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
+  },
+  {
+   "store": "naver",
+   "id": "9648803696",
+   "name": "스타벅스 파베 초콜릿 다크",
+   "url": "https://brand.naver.com/starbucks/products/9648803696",
+   "price": 17910,
+   "originalPrice": 19900,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-15T12:18:00+09:00",
+   "verifiedAt": "2026-12-15T12:18:00+09:00",
+   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
+  },
+  {
+   "store": "naver",
+   "id": "9648757677",
+   "name": "스타벅스 파베 초콜릿 밀크",
+   "url": "https://brand.naver.com/starbucks/products/9648757677",
+   "price": 17910,
+   "originalPrice": 19900,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-15T12:18:00+09:00",
+   "verifiedAt": "2026-12-15T12:18:00+09:00",
+   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
   }
  ]
 }
