@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T12:20:00+09:00",
+ "updatedAt": "2026-12-15T14:41:15+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": false,
-   "checkedAt": "2026-12-14T19:59:40+09:00",
+   "checkedAt": "2026-12-15T14:41:15+09:00",
    "lastSuccessAt": "2026-12-07T02:27:56+09:00",
    "scanned": 265,
    "discounted": 1,
@@ -14,38 +14,38 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-14T19:59:40+09:00",
-   "lastSuccessAt": "2026-12-14T19:59:40+09:00",
+   "checkedAt": "2026-12-15T14:41:15+09:00",
+   "lastSuccessAt": "2026-12-15T14:41:15+09:00",
    "scanned": 303,
    "discounted": 25,
    "error": ""
   },
   "wconcept": {
    "name": "W컨셉",
-   "ok": false,
-   "checkedAt": "2026-12-14T19:59:40+09:00",
-   "lastSuccessAt": "2026-12-14T16:34:41+09:00",
-   "scanned": 286,
+   "ok": true,
+   "checkedAt": "2026-12-15T14:41:15+09:00",
+   "lastSuccessAt": "2026-12-15T14:41:15+09:00",
+   "scanned": 278,
    "discounted": 2,
-   "error": "https://gw-front.wconcept.co.kr/display/api/brand/v1/products/116134 -> HTTP Error 403: Forbidden"
+   "error": ""
   },
   "kakao": {
    "name": "카카오 선물하기",
    "ok": true,
-   "checkedAt": "2026-12-14T19:59:40+09:00",
-   "lastSuccessAt": "2026-12-14T19:59:40+09:00",
+   "checkedAt": "2026-12-15T14:41:15+09:00",
+   "lastSuccessAt": "2026-12-15T14:41:15+09:00",
    "scanned": 86,
-   "discounted": 3,
+   "discounted": 0,
    "error": ""
   },
   "naver": {
    "name": "네이버 공식스토어",
-   "ok": true,
-   "checkedAt": "2026-12-15T12:17:00+09:00",
+   "ok": false,
+   "checkedAt": "2026-12-15T14:41:15+09:00",
    "lastSuccessAt": "2026-12-15T12:17:00+09:00",
    "scanned": 323,
-   "discounted": 46,
-   "error": "",
+   "discounted": 75,
+   "error": "네이버 Work 스냅샷이 340시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-15T12:17:00+09:00",
    "offerType": "fixed"
@@ -362,19 +362,6 @@
    "verificationStatus": "unverified"
   },
   {
-   "store": "kakao",
-   "id": "13435591",
-   "name": "\"특별한 각인 메시지\" [각인] 스타벅스 하우스 그린 장우산",
-   "url": "https://gift.kakao.com/product/13435591",
-   "image": "https://img1.kakaocdn.net/thumb/C305x305@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261119172512_607e0b11235f4f2a9efb58407abafa3b.png",
-   "price": 28000,
-   "originalPrice": 28000,
-   "rate": 0,
-   "soldOut": false,
-   "firstSeen": "2026-12-07T02:27:56+09:00",
-   "verifiedAt": "2026-12-15T12:13:00+09:00"
-  },
-  {
    "store": "naver",
    "id": "10823476170",
    "name": "JON 보온병 480ml, 블랙 워드마크",
@@ -540,19 +527,6 @@
    "verifiedAt": "2026-12-08T19:29:02+09:00"
   },
   {
-   "store": "kakao",
-   "id": "10586126",
-   "name": "\"에코텀블러 음료쿠폰 2장 증정\" [각인] JNL 워드마크 보온병 350ml (3종 택 1) +에코텀블러음료쿠폰(카톡발송)",
-   "url": "https://gift.kakao.com/product/10586126",
-   "image": "https://img1.kakaocdn.net/thumb/C305x305@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261207085752_121e2acaa7344c1f9c0f97b13b88e2db.png",
-   "price": 42000,
-   "originalPrice": 42000,
-   "rate": 0,
-   "soldOut": false,
-   "firstSeen": "2026-12-07T02:27:56+09:00",
-   "verifiedAt": "2026-12-15T12:13:00+09:00"
-  },
-  {
    "store": "29cm",
    "id": "4239512",
    "name": "베이지 리프 투 커피 머그 355ml",
@@ -642,19 +616,6 @@
    "soldOut": false,
    "coupon": false,
    "firstSeen": "2026-12-14T19:59:40+09:00"
-  },
-  {
-   "store": "kakao",
-   "id": "2244072",
-   "name": "\"민트 리유저블 백 증정\" SS 콩코드 사이렌 화이트 텀블러 591ml +에코텀블러음료쿠폰(카톡발송)",
-   "url": "https://gift.kakao.com/product/2244072",
-   "image": "https://img1.kakaocdn.net/thumb/C305x305@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261207084158_5dd4dc7a630e4bb3b0ee093484b91251.png",
-   "price": 35000,
-   "originalPrice": 35000,
-   "rate": 0,
-   "soldOut": false,
-   "firstSeen": "2026-12-07T02:27:56+09:00",
-   "verifiedAt": "2026-12-15T12:13:00+09:00"
   },
   {
    "store": "29cm",
@@ -931,6 +892,19 @@
   },
   {
    "store": "naver",
+   "id": "11519188684",
+   "name": "SS 데비 머그 414ml, 그린",
+   "url": "https://brand.naver.com/starbucks/products/11519188684",
+   "price": 24300,
+   "originalPrice": 27000,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-15T12:18:00+09:00",
+   "verifiedAt": "2026-12-15T12:18:00+09:00",
+   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
+  },
+  {
+   "store": "naver",
    "id": "11519190857",
    "name": "SS 데비 머그 414ml, 민트",
    "url": "https://brand.naver.com/starbucks/products/11519190857",
@@ -1051,6 +1025,19 @@
   },
   {
    "store": "naver",
+   "id": "11240344346",
+   "name": "사이렌 글라스 500ml (2P) 핸들",
+   "url": "https://brand.naver.com/starbucks/products/11240344346",
+   "price": 18000,
+   "originalPrice": 20000,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-15T12:18:00+09:00",
+   "verifiedAt": "2026-12-15T12:18:00+09:00",
+   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
+  },
+  {
+   "store": "naver",
    "id": "10280260910",
    "name": "사이렌 글라스볼 우드스푼세트",
    "url": "https://brand.naver.com/starbucks/products/10280260910",
@@ -1116,6 +1103,32 @@
   },
   {
    "store": "naver",
+   "id": "9648803696",
+   "name": "스타벅스 파베 초콜릿 다크",
+   "url": "https://brand.naver.com/starbucks/products/9648803696",
+   "price": 17910,
+   "originalPrice": 19900,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-15T12:18:00+09:00",
+   "verifiedAt": "2026-12-15T12:18:00+09:00",
+   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
+  },
+  {
+   "store": "naver",
+   "id": "9648757677",
+   "name": "스타벅스 파베 초콜릿 밀크",
+   "url": "https://brand.naver.com/starbucks/products/9648757677",
+   "price": 17910,
+   "originalPrice": 19900,
+   "rate": 10,
+   "soldOut": false,
+   "firstSeen": "2026-12-15T12:18:00+09:00",
+   "verifiedAt": "2026-12-15T12:18:00+09:00",
+   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
+  },
+  {
+   "store": "naver",
    "id": "12543490328",
    "name": "스태카 컬러 머그볼 260ml 3P",
    "url": "https://brand.naver.com/starbucks/products/12543490328",
@@ -1140,8 +1153,8 @@
    "firstSeen": "2026-10-01T11:26:53+09:00",
    "offerType": "coupon",
    "offerNote": "상품 쿠폰 적용가",
-   "verificationStatus": "verified",
-   "verifiedAt": "2026-12-14T16:34:41+09:00"
+   "verifiedAt": "2026-12-14T16:34:41+09:00",
+   "verificationStatus": "verified"
   },
   {
    "store": "wconcept",
@@ -1156,8 +1169,8 @@
    "firstSeen": "2026-10-01T11:26:53+09:00",
    "offerType": "coupon",
    "offerNote": "상품 쿠폰 적용가",
-   "verificationStatus": "verified",
-   "verifiedAt": "2026-12-14T16:34:41+09:00"
+   "verifiedAt": "2026-12-14T16:34:41+09:00",
+   "verificationStatus": "verified"
   },
   {
    "store": "naver",
@@ -1373,58 +1386,6 @@
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-10T19:11:26+09:00",
    "offerNote": "배송비 3,000원"
-  },
-  {
-   "store": "naver",
-   "id": "11240344346",
-   "name": "사이렌 글라스 500ml (2P) 핸들",
-   "url": "https://brand.naver.com/starbucks/products/11240344346",
-   "price": 18000,
-   "originalPrice": 20000,
-   "rate": 10,
-   "soldOut": false,
-   "firstSeen": "2026-12-15T12:18:00+09:00",
-   "verifiedAt": "2026-12-15T12:18:00+09:00",
-   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
-  },
-  {
-   "store": "naver",
-   "id": "11519188684",
-   "name": "SS 데비 머그 414ml, 그린",
-   "url": "https://brand.naver.com/starbucks/products/11519188684",
-   "price": 24300,
-   "originalPrice": 27000,
-   "rate": 10,
-   "soldOut": false,
-   "firstSeen": "2026-12-15T12:18:00+09:00",
-   "verifiedAt": "2026-12-15T12:18:00+09:00",
-   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
-  },
-  {
-   "store": "naver",
-   "id": "9648803696",
-   "name": "스타벅스 파베 초콜릿 다크",
-   "url": "https://brand.naver.com/starbucks/products/9648803696",
-   "price": 17910,
-   "originalPrice": 19900,
-   "rate": 10,
-   "soldOut": false,
-   "firstSeen": "2026-12-15T12:18:00+09:00",
-   "verifiedAt": "2026-12-15T12:18:00+09:00",
-   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
-  },
-  {
-   "store": "naver",
-   "id": "9648757677",
-   "name": "스타벅스 파베 초콜릿 밀크",
-   "url": "https://brand.naver.com/starbucks/products/9648757677",
-   "price": 17910,
-   "originalPrice": 19900,
-   "rate": 10,
-   "soldOut": false,
-   "firstSeen": "2026-12-15T12:18:00+09:00",
-   "verifiedAt": "2026-12-15T12:18:00+09:00",
-   "offerNote": "배송비 3,000원 (30,000원 이상 무료)"
   }
  ]
 }
