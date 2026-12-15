@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T12:18:00+09:00",
+ "updatedAt": "2026-12-15T12:20:00+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -40,14 +40,14 @@
   },
   "naver": {
    "name": "네이버 공식스토어",
-   "ok": false,
-   "checkedAt": "2026-12-14T19:59:40+09:00",
-   "lastSuccessAt": "2026-12-02T10:13:00+09:00",
-   "scanned": 357,
-   "discounted": 71,
-   "error": "네이버 Work 스냅샷이 321시간 전 자료임",
+   "ok": true,
+   "checkedAt": "2026-12-15T12:17:00+09:00",
+   "lastSuccessAt": "2026-12-15T12:17:00+09:00",
+   "scanned": 323,
+   "discounted": 46,
+   "error": "",
    "source": "work-browser",
-   "snapshotAt": "2026-12-01T10:21:35+09:00",
+   "snapshotAt": "2026-12-15T12:17:00+09:00",
    "offerType": "fixed"
   }
  },
@@ -125,7 +125,8 @@
    "originalPrice": 114000,
    "rate": 33,
    "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -137,7 +138,8 @@
    "originalPrice": 114000,
    "rate": 33,
    "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -149,7 +151,8 @@
    "originalPrice": 114000,
    "rate": 33,
    "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -174,7 +177,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -186,7 +190,8 @@
    "soldOut": true,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -198,7 +203,8 @@
    "soldOut": true,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -326,7 +332,8 @@
    "originalPrice": 76000,
    "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -338,7 +345,8 @@
    "originalPrice": 76000,
    "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -350,7 +358,8 @@
    "originalPrice": 76000,
    "rate": 25,
    "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "kakao",
@@ -413,7 +422,8 @@
    "originalPrice": 135000,
    "rate": 20,
    "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -425,7 +435,8 @@
    "originalPrice": 135000,
    "rate": 20,
    "soldOut": false,
-   "firstSeen": "2026-11-10T19:32:46+09:00"
+   "firstSeen": "2026-11-10T19:32:46+09:00",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -863,7 +874,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -914,7 +926,8 @@
    "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
-   "offerNote": "무료배송"
+   "offerNote": "무료배송",
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -927,7 +940,7 @@
    "soldOut": false,
    "firstSeen": "2026-12-10T10:10:16+09:00",
    "verifiedAt": "2026-12-10T10:10:16+09:00",
-   "verificationStatus": "verified"
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -981,7 +994,8 @@
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-02T10:13:00+09:00",
    "offerNote": "무료배송",
-   "originalPrice": 42000
+   "originalPrice": 42000,
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
@@ -1033,7 +1047,7 @@
    "soldOut": false,
    "firstSeen": "2026-12-10T10:10:16+09:00",
    "verifiedAt": "2026-12-10T10:10:16+09:00",
-   "verificationStatus": "verified"
+   "verificationStatus": "unverified"
   },
   {
    "store": "naver",
