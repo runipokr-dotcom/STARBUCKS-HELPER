@@ -1386,6 +1386,20 @@
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-10T19:11:26+09:00",
    "offerNote": "배송비 3,000원"
-  }
+  },
+    {
+      "store": "wconcept",
+      "id": "308516983",
+      "name": "SS 시그니처 포포 텀블러 296ml",
+      "url": "https://www.wconcept.co.kr/Product/308516983",
+      "price": 27550,
+      "originalPrice": 29000,
+      "rate": 5,
+      "soldOut": false,
+      "firstSeen": "2026-12-16T10:11:00.080Z",
+      "offerType": "coupon",
+      "offerNote": "상품 쿠폰 적용가 · 30,000원 미만 배송비 3,000원",
+      "verificationStatus": "verified"
+    }
  ]
 }
