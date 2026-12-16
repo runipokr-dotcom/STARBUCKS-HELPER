@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T19:18:12+09:00",
+ "updatedAt": "2026-12-17T04:08:43+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": false,
-   "checkedAt": "2026-12-16T19:18:12+09:00",
+   "checkedAt": "2026-12-17T04:08:43+09:00",
    "lastSuccessAt": "2026-12-07T02:27:56+09:00",
    "scanned": 265,
    "discounted": 1,
@@ -14,38 +14,38 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-16T19:18:12+09:00",
-   "lastSuccessAt": "2026-12-16T19:18:12+09:00",
+   "checkedAt": "2026-12-17T04:08:43+09:00",
+   "lastSuccessAt": "2026-12-17T04:08:43+09:00",
    "scanned": 303,
    "discounted": 25,
    "error": ""
   },
   "wconcept": {
    "name": "W컨셉",
-   "ok": true,
-   "checkedAt": "2026-12-16T19:18:12+09:00",
+   "ok": false,
+   "checkedAt": "2026-12-17T04:08:43+09:00",
    "lastSuccessAt": "2026-12-16T19:18:12+09:00",
    "scanned": 278,
    "discounted": 229,
-   "error": ""
+   "error": "https://gw-front.wconcept.co.kr/display/api/brand/v1/products/116134 -> HTTP Error 403: Forbidden"
   },
   "kakao": {
    "name": "카카오 선물하기",
-   "ok": true,
-   "checkedAt": "2026-12-16T19:18:12+09:00",
+   "ok": false,
+   "checkedAt": "2026-12-17T04:08:43+09:00",
    "lastSuccessAt": "2026-12-16T19:18:12+09:00",
    "scanned": 100,
    "discounted": 0,
-   "error": ""
+   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://gift.kakao.com/brand/11297\", waiting until \"domcontentloaded\"\n"
   },
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-16T19:18:12+09:00",
+   "checkedAt": "2026-12-17T04:08:43+09:00",
    "lastSuccessAt": "2026-12-15T12:17:00+09:00",
    "scanned": 323,
    "discounted": 75,
-   "error": "네이버 Work 스냅샷이 368시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 377시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-15T12:17:00+09:00",
    "offerType": "fixed"
