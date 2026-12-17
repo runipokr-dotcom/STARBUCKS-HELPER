@@ -497,7 +497,7 @@
    "price": 64500,
    "originalPrice": 77400,
    "rate": 16,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-11-10T19:32:46+09:00",
    "verifiedAt": "2026-12-03T19:00:00+09:00"
   },
