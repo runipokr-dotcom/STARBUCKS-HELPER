@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T12:33:12+09:00",
+ "updatedAt": "2026-12-17T19:07:06+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -730,9 +730,10 @@
    "price": 27000,
    "originalPrice": 30000,
    "rate": 10,
-   "soldOut": false,
+   "soldOut": true,
    "coupon": false,
-   "firstSeen": "2026-12-14T19:59:40+09:00"
+   "firstSeen": "2026-12-14T19:59:40+09:00",
+   "verifiedAt": "2026-12-17T19:07:06+09:00"
   },
   {
    "store": "29cm",
@@ -3937,6 +3938,48 @@
    "firstSeen": "2026-12-16T19:18:12+09:00"
   },
   {
+   "store": "kakao",
+   "id": "13435591",
+   "name": "\"특별한 각인 메시지\" [각인] 스타벅스 하우스 그린 장우산",
+   "url": "https://gift.kakao.com/product/13435591",
+   "image": "https://img1.kakaocdn.net/thumb/C305x305@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261119172512_607e0b11235f4f2a9efb58407abafa3b.png",
+   "price": 28000,
+   "originalPrice": 28000,
+   "rate": 0,
+   "soldOut": false,
+   "firstSeen": "2026-12-07T02:27:56+09:00",
+   "verifiedAt": "2026-12-17T19:07:06+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "kakao",
+   "id": "10586126",
+   "name": "\"특별한 각인 메시지\" [각인] JNL 워드마크 보온병 350ml (3종 택 1) +에코텀블러음료쿠폰(카톡발송)",
+   "url": "https://gift.kakao.com/product/10586126",
+   "image": "https://img1.kakaocdn.net/thumb/C305x305@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261207085752_121e2acaa7344c1f9c0f97b13b88e2db.png",
+   "price": 42000,
+   "originalPrice": 42000,
+   "rate": 0,
+   "soldOut": false,
+   "firstSeen": "2026-12-07T02:27:56+09:00",
+   "verifiedAt": "2026-12-17T19:07:06+09:00",
+   "offerNote": "무료배송"
+  },
+  {
+   "store": "kakao",
+   "id": "2244072",
+   "name": "\"넉넉한 벤티\" SS 콩코드 사이렌 화이트 텀블러 591ml +에코텀블러음료쿠폰(카톡발송)",
+   "url": "https://gift.kakao.com/product/2244072",
+   "image": "https://img1.kakaocdn.net/thumb/C305x305@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261207084158_5dd4dc7a630e4bb3b0ee093484b91251.png",
+   "price": 35000,
+   "originalPrice": 35000,
+   "rate": 0,
+   "soldOut": false,
+   "firstSeen": "2026-12-07T02:27:56+09:00",
+   "verifiedAt": "2026-12-17T19:07:06+09:00",
+   "offerNote": "무료배송"
+  },
+  {
    "store": "musinsa",
    "id": "6347243",
    "name": "SS 시그니처 포포 텀블러 296ml",
@@ -3951,9 +3994,9 @@
    "conditionalPrice": 26970,
    "conditionalLabel": "로그인 계정별 나의 할인가",
    "offerNote": "공개 표시가 29,000원 · 로그인 계정별 나의 할인가 26,970원(계정 조건부) · 카카오톡 음료쿠폰 포함 · 정확 상품명 검색 1건 · 구매하기 활성 · 전 품목 무료배송(일부 상품·도서산간 제외)",
-   "verifiedAt": "2026-12-05T10:09:22+09:00",
-   "verificationStatus": "unverified",
-   "manualExpiresAt": "2026-12-06T04:09:22+09:00",
+   "verifiedAt": "2026-12-17T19:07:06+09:00",
+   "verificationStatus": "verified",
+   "manualExpiresAt": "2026-12-18T19:07:06+09:00",
    "manualPinned": true
   },
   {
