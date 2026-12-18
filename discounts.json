@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T00:23:11+09:00",
+ "updatedAt": "2026-12-18T11:44:53+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": false,
-   "checkedAt": "2026-12-18T00:23:11+09:00",
+   "checkedAt": "2026-12-18T11:44:53+09:00",
    "lastSuccessAt": "2026-12-07T02:27:56+09:00",
    "scanned": 265,
    "discounted": 1,
@@ -14,8 +14,8 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-18T00:23:11+09:00",
-   "lastSuccessAt": "2026-12-18T00:23:11+09:00",
+   "checkedAt": "2026-12-18T11:44:53+09:00",
+   "lastSuccessAt": "2026-12-18T11:44:53+09:00",
    "scanned": 303,
    "discounted": 25,
    "error": ""
@@ -23,8 +23,8 @@
   "wconcept": {
    "name": "W컨셉",
    "ok": true,
-   "checkedAt": "2026-12-18T00:23:11+09:00",
-   "lastSuccessAt": "2026-12-18T00:23:11+09:00",
+   "checkedAt": "2026-12-18T11:44:53+09:00",
+   "lastSuccessAt": "2026-12-18T11:44:53+09:00",
    "scanned": 278,
    "discounted": 229,
    "error": ""
@@ -32,20 +32,20 @@
   "kakao": {
    "name": "카카오 선물하기",
    "ok": true,
-   "checkedAt": "2026-12-18T00:23:11+09:00",
-   "lastSuccessAt": "2026-12-18T00:23:11+09:00",
-   "scanned": 101,
+   "checkedAt": "2026-12-18T11:44:53+09:00",
+   "lastSuccessAt": "2026-12-18T11:44:53+09:00",
+   "scanned": 102,
    "discounted": 0,
    "error": ""
   },
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-18T00:23:11+09:00",
+   "checkedAt": "2026-12-18T11:44:53+09:00",
    "lastSuccessAt": "2026-12-15T12:17:00+09:00",
    "scanned": 323,
    "discounted": 75,
-   "error": "네이버 Work 스냅샷이 398시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 409시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-15T12:17:00+09:00",
    "offerType": "fixed"
@@ -99,7 +99,7 @@
    "price": 24000,
    "originalPrice": 40000,
    "rate": 40,
-   "soldOut": true,
+   "soldOut": false,
    "coupon": false,
    "firstSeen": "2026-12-14T19:59:40+09:00"
   },
@@ -548,7 +548,7 @@
    "price": 18480,
    "originalPrice": 21000,
    "rate": 12,
-   "soldOut": false,
+   "soldOut": true,
    "coupon": false,
    "firstSeen": "2026-12-14T19:59:40+09:00"
   },
