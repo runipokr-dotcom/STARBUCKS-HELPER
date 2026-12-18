@@ -497,9 +497,9 @@
    "price": 64500,
    "originalPrice": 77400,
    "rate": 16,
-   "soldOut": true,
+   "soldOut": false,
    "firstSeen": "2026-11-10T19:32:46+09:00",
-   "verifiedAt": "2026-12-03T19:00:00+09:00"
+   "verifiedAt": "2026-12-18T19:06:49+09:00"
   },
   {
    "store": "naver",
@@ -4000,9 +4000,9 @@
    "url": "https://brand.naver.com/starbucks/products/11839756925",
    "price": 45000,
    "rate": 0,
-   "soldOut": true,
+   "soldOut": false,
    "firstSeen": "2026-12-02T10:13:00+09:00",
-   "verifiedAt": "2026-12-10T19:11:26+09:00",
+   "verifiedAt": "2026-12-18T19:06:49+09:00",
    "offerNote": "무료배송"
   },
   {
