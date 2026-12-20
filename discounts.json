@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T19:19:33+09:00",
+ "updatedAt": "2026-12-20T23:52:28+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": false,
-   "checkedAt": "2026-12-20T11:23:52+09:00",
+   "checkedAt": "2026-12-20T23:52:28+09:00",
    "lastSuccessAt": "2026-12-07T02:27:56+09:00",
    "scanned": 265,
    "discounted": 1,
@@ -14,38 +14,38 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-20T11:23:52+09:00",
-   "lastSuccessAt": "2026-12-20T11:23:52+09:00",
+   "checkedAt": "2026-12-20T23:52:28+09:00",
+   "lastSuccessAt": "2026-12-20T23:52:28+09:00",
    "scanned": 303,
    "discounted": 25,
    "error": ""
   },
   "wconcept": {
    "name": "W컨셉",
-   "ok": false,
-   "checkedAt": "2026-12-20T11:23:52+09:00",
-   "lastSuccessAt": "2026-12-19T23:40:35+09:00",
+   "ok": true,
+   "checkedAt": "2026-12-20T23:52:28+09:00",
+   "lastSuccessAt": "2026-12-20T23:52:28+09:00",
    "scanned": 278,
    "discounted": 245,
-   "error": "https://gw-front.wconcept.co.kr/display/api/brand/v1/products/116134 -> HTTP Error 403: Forbidden"
+   "error": ""
   },
   "kakao": {
    "name": "카카오 선물하기",
-   "ok": false,
-   "checkedAt": "2026-12-20T11:23:52+09:00",
-   "lastSuccessAt": "2026-12-19T23:40:35+09:00",
-   "scanned": 101,
-   "discounted": 1,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://gift.kakao.com/brand/11297\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "checkedAt": "2026-12-20T23:52:28+09:00",
+   "lastSuccessAt": "2026-12-20T23:52:28+09:00",
+   "scanned": 100,
+   "discounted": 0,
+   "error": ""
   },
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-20T11:23:52+09:00",
+   "checkedAt": "2026-12-20T23:52:28+09:00",
    "lastSuccessAt": "2026-12-20T10:07:00+09:00",
    "scanned": 323,
    "discounted": 78,
-   "error": "네이버 Work 스냅샷이 457시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 469시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-20T10:07:00+09:00",
    "offerType": "fixed"
@@ -550,7 +550,7 @@
    "price": 18480,
    "originalPrice": 21000,
    "rate": 12,
-   "soldOut": false,
+   "soldOut": true,
    "coupon": false,
    "firstSeen": "2026-12-14T19:59:40+09:00"
   },
@@ -4469,19 +4469,6 @@
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-10T19:11:26+09:00",
    "offerNote": "배송비 3,000원"
-  },
-  {
-   "store": "kakao",
-   "id": "11563881",
-   "name": "SS 데비 머그 414ml 2P",
-   "url": "https://gift.kakao.com/product/11563881",
-   "price": 37800,
-   "originalPrice": 54000,
-   "rate": 30,
-   "soldOut": false,
-   "firstSeen": "2026-12-20T19:19:33+09:00",
-   "verifiedAt": "2026-12-20T19:01:00+09:00",
-   "offerNote": "블랙·그린·민트 옵션, 기본 무료배송 (제주·도서산간 3,000원 추가)"
   }
  ]
 }
