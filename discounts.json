@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T10:04:00+09:00",
+ "updatedAt": "2026-12-21T11:41:04+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": false,
-   "checkedAt": "2026-12-20T23:52:28+09:00",
+   "checkedAt": "2026-12-21T11:41:04+09:00",
    "lastSuccessAt": "2026-12-07T02:27:56+09:00",
    "scanned": 265,
    "discounted": 1,
@@ -14,8 +14,8 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-20T23:52:28+09:00",
-   "lastSuccessAt": "2026-12-20T23:52:28+09:00",
+   "checkedAt": "2026-12-21T11:41:04+09:00",
+   "lastSuccessAt": "2026-12-21T11:41:04+09:00",
    "scanned": 303,
    "discounted": 25,
    "error": ""
@@ -23,8 +23,8 @@
   "wconcept": {
    "name": "W컨셉",
    "ok": true,
-   "checkedAt": "2026-12-20T23:52:28+09:00",
-   "lastSuccessAt": "2026-12-20T23:52:28+09:00",
+   "checkedAt": "2026-12-21T11:41:04+09:00",
+   "lastSuccessAt": "2026-12-21T11:41:04+09:00",
    "scanned": 278,
    "discounted": 245,
    "error": ""
@@ -32,20 +32,20 @@
   "kakao": {
    "name": "카카오 선물하기",
    "ok": true,
-   "checkedAt": "2026-12-20T23:52:28+09:00",
-   "lastSuccessAt": "2026-12-20T23:52:28+09:00",
-   "scanned": 100,
+   "checkedAt": "2026-12-21T11:41:04+09:00",
+   "lastSuccessAt": "2026-12-21T11:41:04+09:00",
+   "scanned": 101,
    "discounted": 0,
    "error": ""
   },
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-20T23:52:28+09:00",
+   "checkedAt": "2026-12-21T11:41:04+09:00",
    "lastSuccessAt": "2026-12-20T10:07:00+09:00",
    "scanned": 323,
    "discounted": 78,
-   "error": "네이버 Work 스냅샷이 469시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 481시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-20T10:07:00+09:00",
    "offerType": "fixed"
@@ -1266,7 +1266,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -2154,7 +2154,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -2266,7 +2266,7 @@
    "offerType": "fixed",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -2321,7 +2321,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -2424,7 +2424,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -2492,7 +2492,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -2523,7 +2523,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -2578,7 +2578,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -2597,7 +2597,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -2616,7 +2616,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -3427,7 +3427,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -3446,7 +3446,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -3645,7 +3645,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -3844,7 +3844,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -3995,7 +3995,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
@@ -4014,7 +4014,7 @@
    "offerNote": "쿠폰받기 조건부, 일반 판매가와 별도",
    "firstSeen": "2026-12-20T10:07:00+09:00",
    "verifiedAt": "2026-12-20T10:07:00+09:00",
-   "verificationStatus": "verified",
+   "verificationStatus": "unverified",
    "manualPinned": true,
    "manualExpiresAt": "2026-12-21T10:07:00+09:00"
   },
