@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T11:41:04+09:00",
+ "updatedAt": "2026-12-21T19:01:00+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -35,7 +35,7 @@
    "checkedAt": "2026-12-21T11:41:04+09:00",
    "lastSuccessAt": "2026-12-21T11:41:04+09:00",
    "scanned": 101,
-   "discounted": 0,
+   "discounted": 1,
    "error": ""
   },
   "naver": {
@@ -4471,6 +4471,19 @@
    "firstSeen": "2026-12-02T10:13:00+09:00",
    "verifiedAt": "2026-12-10T19:11:26+09:00",
    "offerNote": "배송비 3,000원"
+  },
+  {
+   "store": "kakao",
+   "id": "11563881",
+   "name": "SS 데비 머그 414ml 2P",
+   "url": "https://gift.kakao.com/product/11563881",
+   "price": 37800,
+   "originalPrice": 54000,
+   "rate": 30,
+   "soldOut": false,
+   "firstSeen": "2026-12-20T19:19:33+09:00",
+   "verifiedAt": "2026-12-21T19:01:00+09:00",
+   "offerNote": "블랙·그린·민트 옵션, 기본 무료배송 (제주·도서산간 3,000원 추가)"
   }
  ]
 }
