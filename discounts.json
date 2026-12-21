@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T23:52:28+09:00",
+ "updatedAt": "2026-12-21T10:04:00+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
@@ -524,9 +524,9 @@
    "price": 41000,
    "originalPrice": 49200,
    "rate": 16,
-   "soldOut": true,
+   "soldOut": false,
    "firstSeen": "2026-11-10T19:32:46+09:00",
-   "verifiedAt": "2026-12-08T19:29:02+09:00"
+   "verifiedAt": "2026-12-21T10:04:00+09:00"
   },
   {
    "store": "29cm",
@@ -1484,8 +1484,9 @@
    "price": 64600,
    "originalPrice": 68000,
    "rate": 5,
-   "soldOut": false,
-   "firstSeen": "2026-12-16T19:18:12+09:00"
+   "soldOut": true,
+   "firstSeen": "2026-12-16T19:18:12+09:00",
+   "verifiedAt": "2026-12-21T10:04:00+09:00"
   },
   {
    "store": "wconcept",
@@ -2460,8 +2461,9 @@
    "price": 38000,
    "originalPrice": 40000,
    "rate": 5,
-   "soldOut": true,
-   "firstSeen": "2026-12-16T19:18:12+09:00"
+   "soldOut": false,
+   "firstSeen": "2026-12-16T19:18:12+09:00",
+   "verifiedAt": "2026-12-21T10:04:00+09:00"
   },
   {
    "store": "wconcept",
@@ -4355,9 +4357,9 @@
    "url": "https://brand.naver.com/starbucks/products/11839756925",
    "price": 45000,
    "rate": 0,
-   "soldOut": false,
+   "soldOut": true,
    "firstSeen": "2026-12-02T10:13:00+09:00",
-   "verifiedAt": "2026-12-18T19:06:49+09:00",
+   "verifiedAt": "2026-12-21T10:04:00+09:00",
    "offerNote": "무료배송"
   },
   {
