@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T03:13:19+09:00",
+ "updatedAt": "2026-12-22T13:16:22+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": false,
-   "checkedAt": "2026-12-22T03:13:19+09:00",
+   "checkedAt": "2026-12-22T13:16:22+09:00",
    "lastSuccessAt": "2026-12-07T02:27:56+09:00",
    "scanned": 265,
    "discounted": 1,
@@ -14,8 +14,8 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-22T03:13:19+09:00",
-   "lastSuccessAt": "2026-12-22T03:13:19+09:00",
+   "checkedAt": "2026-12-22T13:16:22+09:00",
+   "lastSuccessAt": "2026-12-22T13:16:22+09:00",
    "scanned": 303,
    "discounted": 25,
    "error": ""
@@ -23,8 +23,8 @@
   "wconcept": {
    "name": "W컨셉",
    "ok": true,
-   "checkedAt": "2026-12-22T03:13:19+09:00",
-   "lastSuccessAt": "2026-12-22T03:13:19+09:00",
+   "checkedAt": "2026-12-22T13:16:22+09:00",
+   "lastSuccessAt": "2026-12-22T13:16:22+09:00",
    "scanned": 278,
    "discounted": 245,
    "error": ""
@@ -32,8 +32,8 @@
   "kakao": {
    "name": "카카오 선물하기",
    "ok": true,
-   "checkedAt": "2026-12-22T03:13:19+09:00",
-   "lastSuccessAt": "2026-12-22T03:13:19+09:00",
+   "checkedAt": "2026-12-22T13:16:22+09:00",
+   "lastSuccessAt": "2026-12-22T13:16:22+09:00",
    "scanned": 100,
    "discounted": 0,
    "error": ""
@@ -41,11 +41,11 @@
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-22T03:13:19+09:00",
+   "checkedAt": "2026-12-22T13:16:22+09:00",
    "lastSuccessAt": "2026-12-20T10:07:00+09:00",
    "scanned": 323,
    "discounted": 78,
-   "error": "네이버 Work 스냅샷이 496시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 506시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-20T10:07:00+09:00",
    "offerType": "fixed"
@@ -1964,7 +1964,7 @@
    "id": "308979091",
    "name": "SS 펌킨 피너츠 플로우라인 텀블러 473ml",
    "url": "https://www.wconcept.co.kr/Product/308979091",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/91/308979091_ND80182.jpg",
+   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/91/308979091_TN67147.jpg",
    "price": 40850,
    "originalPrice": 43000,
    "rate": 5,
@@ -1976,7 +1976,7 @@
    "id": "307951968",
    "name": "SS 포니앤플라워 엘마 텀블러 473ml",
    "url": "https://www.wconcept.co.kr/Product/307951968",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/68/307951968_NB28399.jpg",
+   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/68/307951968_PD50020.jpg",
    "price": 40850,
    "originalPrice": 43000,
    "rate": 5,
@@ -2036,7 +2036,7 @@
    "id": "308149563",
    "name": "SS 하이드로 플라스크 세이지 텀블러 591ml",
    "url": "https://www.wconcept.co.kr/Product/308149563",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/63/308149563_VS84224.jpg",
+   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/63/308149563_FD42209.jpg",
    "price": 57950,
    "originalPrice": 61000,
    "rate": 5,
@@ -2048,7 +2048,7 @@
    "id": "308149565",
    "name": "SS 하이드로 플라스크 핑크 텀블러 591ml",
    "url": "https://www.wconcept.co.kr/Product/308149565",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/65/308149565_YD97689.jpg",
+   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/65/308149565_HU17408.jpg",
    "price": 49400,
    "originalPrice": 52000,
    "rate": 5,
@@ -3611,7 +3611,7 @@
    "id": "308803878",
    "name": "유어 서머 실리콘 접이식 텀블러 450ml",
    "url": "https://www.wconcept.co.kr/Product/308803878",
-   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/78/308803878_QA43377.jpg",
+   "image": "https://product-image.wconcept.co.kr/productimg/image/img9/78/308803878_WY85872.jpg",
    "price": 23750,
    "originalPrice": 25000,
    "rate": 5,
