@@ -1,5 +1,5 @@
 /*
-STARBUCKS HELPER
+THIS IS MINE HELPER
 File : catalog-online-import.js
 Version : 1.5
 Updated : 2026-10-10

@@ -1,4 +1,4 @@
-// STARBUCKS HELPER online extractor v1.1 (2026-09-04)
+// THIS IS MINE HELPER online extractor v1.1 (2026-09-04)
 // Vercel serverless function. Returns product metadata only; PC-local file saving remains in local-md-helper.py.
 // v1.1: Musinsa gallery fallback also collects product-specific prd_img images.
 

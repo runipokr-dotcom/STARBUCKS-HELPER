@@ -1,5 +1,5 @@
 /*
-STARBUCKS HELPER internal access gate
+THIS IS MINE HELPER internal access gate
 Updated: 2026-09-25
 Public exception: share.html (not loaded there)
 Note: static GitHub Pages gate for casual access control, not a substitute for server-side authentication.

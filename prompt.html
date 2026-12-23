@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ko">
 <head>
+<meta name="robots" content="noindex,nofollow,noarchive">
 <meta charset="utf-8"><script src="auth-gate.js?v=20260925-1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>프롬프트 저장소</title>
@@ -23,9 +24,9 @@ textarea,input{width:100%;border:1px solid #d6dfda;border-radius:7px;background:
 textarea{min-height:120px;resize:vertical}
 input{height:42px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-button{min-height:42px;border:1px solid #006241;border-radius:7px;background:#006241;color:#fff;font-weight:800;font-size:14px;cursor:pointer;padding:0 14px}
+button{min-height:42px;border:1px solid #254c75;border-radius:7px;background:#254c75;color:#fff;font-weight:800;font-size:14px;cursor:pointer;padding:0 14px}
 button.secondary{background:#fff;color:#17211d;border-color:#b9c7c1}
-button.ghost{background:#fff;color:#006241;border-color:#bfe0d2;min-height:34px;font-size:12px;padding:0 10px}
+button.ghost{background:#fff;color:#254c75;border-color:#bfe0d2;min-height:34px;font-size:12px;padding:0 10px}
 button.danger{background:#fff;color:#b42318;border-color:#f0c4bd;min-height:34px;font-size:12px;padding:0 10px}
 button:disabled{opacity:.5;cursor:default}
 .formActions{margin-top:12px;display:flex;justify-content:flex-end}
@@ -39,7 +40,7 @@ button:disabled{opacity:.5;cursor:default}
 .wordBankHead{position:sticky;top:-16px;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin:-16px -16px 14px;padding:16px;background:rgba(255,255,255,.97);border-bottom:1px solid #e3e9e6;border-radius:14px 14px 0 0}
 .wordBankHead h2{font-size:18px;margin:0 0 4px}
 .closeWordBank{width:42px;min-width:42px;padding:0;border-radius:50%;background:#fff;color:#33423c;border-color:#cbd7d1;font-size:22px;font-weight:500}
-.adultBadge{display:inline-flex;align-items:center;min-height:28px;margin-top:8px;padding:0 9px;border-radius:99px;background:#eef5f1;color:#006241;font-size:12px;font-weight:900;white-space:nowrap}
+.adultBadge{display:inline-flex;align-items:center;min-height:28px;margin-top:8px;padding:0 9px;border-radius:99px;background:#eef5f1;color:#254c75;font-size:12px;font-weight:900;white-space:nowrap}
 .localOnlyNote{margin:0 0 14px;padding:10px 12px;border-radius:8px;background:#f5f8f6;color:#53635d;font-size:12px;line-height:1.5}
 .categoryEditor{margin-bottom:14px;border:1px solid #dce3df;border-radius:9px;background:#fbfcfb}
 .categoryEditor summary{padding:11px 12px;cursor:pointer;color:#33423c;font-size:13px;font-weight:900}
@@ -65,17 +66,17 @@ select{width:100%;height:42px;border:1px solid #d6dfda;border-radius:7px;backgro
 .termChips{display:flex;flex-wrap:wrap;gap:7px}
 .termChip{min-height:40px;max-width:100%;padding:7px 11px;border-radius:12px;background:#fff;color:#33423c;border-color:#cbd7d1;font-size:13px;font-weight:700;line-height:1.2;display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;white-space:normal}
 .termChipValue{margin-top:3px;color:#6c7d75;font-size:11px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
-.termChip:hover{border-color:#006241;color:#006241}
-.termChip[aria-pressed="true"]{background:#006241;color:#fff;border-color:#006241;box-shadow:0 0 0 2px #dcefe7}
+.termChip:hover{border-color:#254c75;color:#254c75}
+.termChip[aria-pressed="true"]{background:#254c75;color:#fff;border-color:#254c75;box-shadow:0 0 0 2px #dcefe7}
 .termChip[aria-pressed="true"] .termChipValue{color:#e4f4ed}
 .composerResult{margin-top:14px;padding-top:14px;border-top:1px solid #dce3df}
 .composerResultHead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
 .composerResultHead label{margin:0}
-.selectedCount{font-size:12px;font-weight:900;color:#006241}
+.selectedCount{font-size:12px;font-weight:900;color:#254c75}
 #composerOutput{min-height:110px;background:#f9fbfa}
 .composerActions{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:10px}
 .composerActions button{min-height:42px}
-.composerActions .primaryAction{background:#006241;color:#fff}
+.composerActions .primaryAction{background:#254c75;color:#fff}
 .searchBar{display:flex;gap:8px;align-items:center;margin-bottom:14px}
 .searchBar input{flex:1}
 .count{font-size:12px;color:#64736d;font-weight:800;white-space:nowrap}
@@ -84,12 +85,12 @@ select{width:100%;height:42px;border:1px solid #d6dfda;border-radius:7px;backgro
 .cardHead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .cardTitle{font-size:15px;font-weight:900;color:#17211d;word-break:break-word}
 .cardMeta{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
-.tag{display:inline-flex;background:#eef5f1;color:#006241;border-radius:99px;padding:2px 9px;font-size:11px;font-weight:800}
+.tag{display:inline-flex;background:#eef5f1;color:#254c75;border-radius:99px;padding:2px 9px;font-size:11px;font-weight:800}
 .cardDate{font-size:11px;color:#8a978f;white-space:nowrap;margin-top:2px}
 .cardBody{margin-top:10px;font-size:13px;line-height:1.55;color:#33423c;white-space:pre-wrap;word-break:break-word}
 .cardBody.clamped{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .cardActions{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
-.sourceLink{font-size:12px;color:#006241;text-decoration:none;word-break:break-all}
+.sourceLink{font-size:12px;color:#254c75;text-decoration:none;word-break:break-all}
 .empty{color:#64736d;font-size:14px;padding:20px 4px;text-align:center}
 .homeBtn{position:fixed;right:14px;bottom:14px;z-index:9999;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 14px;border-radius:999px;background:#14211d;color:#fff;text-decoration:none;font-size:13px;font-weight:900;box-shadow:0 6px 20px rgba(0,0,0,.18)}
 @media (max-width:620px){

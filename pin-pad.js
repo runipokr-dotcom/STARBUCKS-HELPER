@@ -4,7 +4,7 @@
     root.id = "helperPinGate";
     root.innerHTML = `
       <style>
-        #helperPinGate{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#063c2d;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+        #helperPinGate{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#172b4d;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
         #helperPinGate *{box-sizing:border-box}
         #helperPinGate .wrap{width:min(100%,360px);padding:28px;text-align:center}
         #helperPinGate h1{margin:0 0 8px;font-size:24px}
@@ -21,7 +21,7 @@
         @keyframes helperPinShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
       </style>
       <div class="wrap">
-        <h1>STARBUCKS HELPER</h1>
+        <h1>THIS IS MINE HELPER</h1>
         <p>6자리 비밀번호를 입력하세요.</p>
         <div class="dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
         <div class="msg"></div>

@@ -1,4 +1,4 @@
-# STARBUCKS HELPER — START HERE
+# THIS IS MINE HELPER — START HERE
 
 이 파일은 HELPER 작업자가 **작업 전에 가장 먼저 읽는 현재 운영 기준**이다.
 상세 변경 이력은 `WORKLOG.md`에 남기되, 여기 내용과 충돌하면 **현재 사용자 확정사항인 이 파일을 우선 확인**하고 필요하면 WORKLOG 최신 항목과 실제 코드를 교차검사한다.
@@ -14,7 +14,7 @@
 과거 WORKLOG 판단이 현재 코드와 다를 수 있으므로 **WORKLOG 문장만 믿고 수정하지 않는다. 실제 main 코드가 최종 확인 대상**이다.
 
 ## 2. HELPER의 실제 업무 흐름
-STARBUCKS HELPER는 단순 쿠폰 페이지가 아니라 디스이스마인 운영 업무 도구다.
+THIS IS MINE HELPER는 디스이스마인의 독립 운영 업무 도구다. 공식 상품 브랜드와 무관하며, 기존 기능과 데이터 식별자는 유지한다.
 
 사입/원가·마진 계산
 → 상품 원본 링크·이미지 수집
