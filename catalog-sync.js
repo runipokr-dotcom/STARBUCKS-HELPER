@@ -31,7 +31,7 @@ Purpose : Cross-device catalog sync + mobile link queue + category-priority sort
   const WORKSPACE_ID = "work-k4m8q2x7n9v3c6p5r8t1";
   const SYNC_STAMP_KEY = "starbucks-helper-catalog-cloud-stamp-v1";
   const DEVICE_ID_KEY = "starbucks-helper-catalog-device-v1";
-  const IMAGE_RECHECK_API = "https://starbucks-helper.vercel.app/api/extract";
+  const IMAGE_RECHECK_API = "https://thisismine-helper.vercel.app/api/extract";
   const CATEGORY_PRIORITY = [
     "텀블러/보온병",
     "머그",

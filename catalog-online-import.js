@@ -15,7 +15,7 @@ Purpose : Mobile-first online Musinsa + Starbucks import through Vercel API + ca
   window.__starbucksCatalogOnlineImportLoaded = true;
 
   const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-  const API = "https://starbucks-helper.vercel.app/api/extract";
+  const API = "https://thisismine-helper.vercel.app/api/extract";
 
   function classifyProductName(name, fallback) {
     const value = String(name || "").trim();

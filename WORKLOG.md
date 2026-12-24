@@ -31,6 +31,11 @@
 - 남은 작업: Vercel 기존 프로젝트에서 중립 도메인 및 API 추출 경로 이관 확인, Firebase 인증 허용 도메인 및 데이터·기기 저장소 이관 검토. 기존 공개 QR과 거래처 링크 유지. 13:59 사용자 수정본 배포 승인. 실제 호스트·API 전환 후 별도 기록. 실제 인증·Firebase·API 또는 도메인 정상운영은 별도 확인 필요.
 
 
+### 운영 반영 검증
+- 14:04 KST GitHub main 시정 commit af7c42069315e945c43eff2c1b4f6d54ef4efd12, Vercel 기존 동일 프로젝트 production READY. 실제 구주소 및 중립 신규 주소 HTTP 200, 독립 이름·업무 안내·PIN 유지. 14:42 중립 주소 thisismine-helper.vercel.app verified.
+- 새·기존 API에 동일 공개 스타벅스 상품 추출 요청을 보내 HTTP 200/ok=true 확인. 새 무신사 추출은 원판매처 HTTP 403으로 실패; 기존 주소도 동일 HTTP 403으로 재현되어 주소 변경 회귀는 아님. 새 API OPTIONS는 HTTP 204 및 GitHub Pages CORS 정상.
+- 기존 API 절대 URL 두 곳을 확인된 중립 주소로 교체하고 브라우저 캐시 버전 갱신. QR·공유데이터·Firebase 설정·주문·PIN·저장 키 동일 유지. 구주소 정리는 새 API 반영 및 동작 확인 이후만 시행.
+
 ### 승인 후 사전 검증
 - 13:59 KST 승인. 원격 main 최신 a1e392c는 기존 후보 f9edb6c 이후 discounts.json 및 WORKLOG만 변경. 최신 기준에 화면·문서 수정만 적용, 최신 할인 데이터 보존.
 - 배포는 기존 Vercel 프로젝트로만 시정 적용. 이전 보고된 호스트는 중립 주소 및 API 이관 검증 후 제거 검토.
