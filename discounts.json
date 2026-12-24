@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T00:59:59+09:00",
+ "updatedAt": "2026-12-24T12:42:54+09:00",
  "stores": {
   "musinsa": {
    "name": "무신사",
    "ok": false,
-   "checkedAt": "2026-12-24T00:59:59+09:00",
+   "checkedAt": "2026-12-24T12:42:54+09:00",
    "lastSuccessAt": "2026-12-07T02:27:56+09:00",
    "scanned": 265,
    "discounted": 1,
@@ -14,17 +14,17 @@
   "29cm": {
    "name": "29CM",
    "ok": true,
-   "checkedAt": "2026-12-24T00:59:59+09:00",
-   "lastSuccessAt": "2026-12-24T00:59:59+09:00",
-   "scanned": 304,
+   "checkedAt": "2026-12-24T12:42:54+09:00",
+   "lastSuccessAt": "2026-12-24T12:42:54+09:00",
+   "scanned": 305,
    "discounted": 25,
    "error": ""
   },
   "wconcept": {
    "name": "W컨셉",
    "ok": true,
-   "checkedAt": "2026-12-24T00:59:59+09:00",
-   "lastSuccessAt": "2026-12-24T00:59:59+09:00",
+   "checkedAt": "2026-12-24T12:42:54+09:00",
+   "lastSuccessAt": "2026-12-24T12:42:54+09:00",
    "scanned": 278,
    "discounted": 245,
    "error": ""
@@ -32,20 +32,20 @@
   "kakao": {
    "name": "카카오 선물하기",
    "ok": true,
-   "checkedAt": "2026-12-24T00:59:59+09:00",
-   "lastSuccessAt": "2026-12-24T00:59:59+09:00",
-   "scanned": 100,
+   "checkedAt": "2026-12-24T12:42:54+09:00",
+   "lastSuccessAt": "2026-12-24T12:42:54+09:00",
+   "scanned": 99,
    "discounted": 0,
    "error": ""
   },
   "naver": {
    "name": "네이버 공식스토어",
    "ok": false,
-   "checkedAt": "2026-12-24T00:59:59+09:00",
+   "checkedAt": "2026-12-24T12:42:54+09:00",
    "lastSuccessAt": "2026-12-22T19:04:48+09:00",
    "scanned": 323,
    "discounted": 29,
-   "error": "네이버 Work 스냅샷이 29시간 전 자료임",
+   "error": "네이버 Work 스냅샷이 41시간 전 자료임",
    "source": "work-browser",
    "snapshotAt": "2026-12-22T19:04:48+09:00",
    "offerType": "fixed"
